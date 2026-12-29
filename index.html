@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hunter × Hunter — Hisoka's Condition</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230e1014'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-weight='900' font-size='15' fill='%23f2bc38'%3EH%3Ctspan fill='%23d9384e'%3E%C3%97%3C/tspan%3EH%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-left">
+      <button type="button" id="indexToggleBtn" class="icon-btn" aria-expanded="false" aria-controls="indexDrawer" title="Toggle page index (I)">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="5" height="5" stroke="currentColor" stroke-width="1.4"/>
+          <rect x="9.5" y="1.5" width="5" height="5" stroke="currentColor" stroke-width="1.4"/>
+          <rect x="1.5" y="9.5" width="5" height="5" stroke="currentColor" stroke-width="1.4"/>
+          <rect x="9.5" y="9.5" width="5" height="5" stroke="currentColor" stroke-width="1.4"/>
+        </svg>
+        <span>Pages</span>
+      </button>
+
+      <div class="title-lockup">
+        <span class="title-main">HUNTER <span class="title-x">×</span> HUNTER</span>
+        <span class="title-sub">200F · HISOKA'S CONDITION</span>
+      </div>
+    </div>
+
+    <div class="masthead-center">
+      <div class="tool-group" role="group" aria-label="Color reveal mode">
+        <button type="button" data-mode="aura" class="active" title="Color follows your cursor">Aura</button>
+        <button type="button" data-mode="paint" title="Brush permanent color onto the page">Nen Paint</button>
+        <button type="button" data-mode="panel" title="Click individual panels to reveal color">Gyo Panels</button>
+        <button type="button" data-mode="color" title="View full color pages">Full Color</button>
+      </div>
+
+      <label class="brush-control" id="brushControl" title="Adjust reveal radius">
+        <span class="brush-label">Radius</span>
+        <input id="radiusSlider" type="range" min="80" max="420" value="200" />
+        <span id="radiusValue" class="brush-val">200</span>
+      </label>
+    </div>
+
+    <div class="masthead-right">
+      <div class="tool-group" role="group" aria-label="Reading layout">
+        <button type="button" data-layout="scroll" class="active">Scroll</button>
+        <button type="button" data-layout="paged">Page</button>
+      </div>
+
+      <button type="button" id="bgmToggleBtn" class="icon-btn active" aria-pressed="true" title="Toggle background music (B)">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M6 12.5V3.5L13.5 2V11" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="4.2" cy="12.5" r="1.8" stroke="currentColor" stroke-width="1.4"/>
+          <circle cx="11.7" cy="11" r="1.8" stroke="currentColor" stroke-width="1.4"/>
+        </svg>
+        <span>BGM</span>
+      </button>
+
+      <button type="button" id="voiceToggleBtn" class="icon-btn active" aria-pressed="true" title="Toggle voice-over player (V)">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M2.5 6H5.5L9.5 2.8V13.2L5.5 10H2.5V6Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+          <path d="M11.8 5.2C12.7 6 13.2 7 13.2 8C13.2 9 12.7 10 11.8 10.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+        <span>Voice</span>
+      </button>
+
+      <button type="button" id="resetBtn" class="action-btn" title="Clear painted or revealed color (R)">Reset</button>
+
+      <button type="button" id="pageJumpBtn" class="folio-counter" title="Open page index">
+        <span id="pageIndicator">01 / 39</span>
+      </button>
+    </div>
+  </header>
+
+  <aside id="indexDrawer" class="index-drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="drawer-title-group">
+        <h2>Storyboard Index</h2>
+        <span class="drawer-meta">37 Pages · Covers</span>
+      </div>
+      <button type="button" id="indexCloseBtn" class="icon-btn" aria-label="Close page index">✕</button>
+    </div>
+    <div id="indexGrid" class="index-grid"></div>
+  </aside>
+  <div id="drawerBackdrop" class="drawer-backdrop" aria-hidden="true"></div>
+
+  <main id="reader" class="reader"></main>
+
+  <div id="cursorRing" class="cursor-ring" aria-hidden="true">
+    <span class="reticle-tick tick-n"></span>
+    <span class="reticle-tick tick-s"></span>
+    <span class="reticle-tick tick-w"></span>
+    <span class="reticle-tick tick-e"></span>
+  </div>
+
+  <section id="voiceBar" class="voice-bar visible" aria-label="Voice-over player">
+    <div class="voice-controls">
+      <button type="button" id="voicePrevBtn" class="voice-btn" title="Previous line" aria-label="Previous line">‹</button>
+      <button type="button" id="voicePlayBtn" class="voice-play-btn" title="Play / Pause page narration (Space)" aria-label="Play voice-over">▶</button>
+      <button type="button" id="voiceNextBtn" class="voice-btn" title="Next line" aria-label="Next line">›</button>
+    </div>
+
+    <div class="voice-info">
+      <div class="voice-meta-row">
+        <span id="voiceSpeaker" class="voice-speaker">Voice Ready</span>
+        <span id="voiceProgress" class="voice-progress">0 / 0</span>
+      </div>
+      <div id="voiceCaption" class="voice-caption">Press Play (Space) or click any speech bubble</div>
+    </div>
+
+    <div class="voice-right">
+      <button type="button" id="voiceAutoBtn" class="voice-pill active" aria-pressed="true" title="Auto-advance to next page when narration finishes">Auto</button>
+      <button type="button" id="voiceMuteBtn" class="voice-btn" title="Mute / Unmute (M)" aria-label="Mute or unmute">🔊</button>
+      <input id="voiceVolumeSlider" class="voice-volume" type="range" min="0" max="1" step="0.05" value="0.9" aria-label="Voice volume" />
+    </div>
+  </section>
+
+  <nav id="pagerBar" class="pager-bar" aria-label="Page navigation">
+    <button type="button" id="prevPageBtn" class="pager-btn">← Prev</button>
+    <div class="pager-status">
+      <span id="pagerLabel">Page 1 / 39</span>
+      <span class="pager-hint">← / → or J / K</span>
+    </div>
+    <button type="button" id="nextPageBtn" class="pager-btn">Next →</button>
+  </nav>
+
+  <script src="assets/pages_manifest.js"></script>
+  <script src="assets/audio_manifest.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

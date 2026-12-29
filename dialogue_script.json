@@ -1,0 +1,4878 @@
+{
+  "page_01": [
+    {
+      "id": "p01_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Killua",
+      "layerName": "P1 - What are we gonna find",
+      "speaker": "gon",
+      "text": "What are we gonna find at the 200th floor?",
+      "bbox": {
+        "x": 0.7819,
+        "y": 0.1258,
+        "w": 0.1328,
+        "h": 0.0865
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[curious, upbeat] What are we gonna find at the 200th floor?"
+    },
+    {
+      "id": "p01_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Killua",
+      "layerName": "P1 - This",
+      "speaker": "killua",
+      "text": "This...",
+      "bbox": {
+        "x": 0.2891,
+        "y": 0.1238,
+        "w": 0.0709,
+        "h": 0.0408
+      },
+      "pauseAfterMs": 180,
+      "skip": false,
+      "dub_text": "[hesitant, thoughtful] This..."
+    },
+    {
+      "id": "p01_03",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Killua",
+      "layerName": "P1 - I don't know either",
+      "speaker": "killua",
+      "text": "...I don't know either. I've never been there...",
+      "bbox": {
+        "x": 0.1767,
+        "y": 0.2108,
+        "w": 0.1472,
+        "h": 0.0865
+      },
+      "pauseAfterMs": 380,
+      "skip": false,
+      "dub_text": "[quiet, casual] ...I don't know either. I've never been there..."
+    },
+    {
+      "id": "p01_sfx_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Killua",
+      "layerName": "P1 - SFX VIIIIM",
+      "speaker": "sfx",
+      "text": "VIIIIM",
+      "bbox": {
+        "x": 0.6923,
+        "y": 0.0052,
+        "w": 0.1178,
+        "h": 0.0497
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p01_sfx_02",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - 200 sign",
+      "layerName": "P2 - SFX CLING",
+      "speaker": "sfx",
+      "text": "CLING",
+      "bbox": {
+        "x": 0.5601,
+        "y": 0.3786,
+        "w": 0.0378,
+        "h": 0.0877
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p01_04",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Zushi",
+      "layerName": "P5 - Killua and Gon are already",
+      "speaker": "wing",
+      "text": "Killua and Gon are already at the 200th floor?",
+      "bbox": {
+        "x": 0.854,
+        "y": 0.7132,
+        "w": 0.1021,
+        "h": 0.1065
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "[calm, mildly surprised] Killua and Gon are already at the 200th floor?"
+    },
+    {
+      "id": "p01_05",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Zushi",
+      "layerName": "P5 - Yes",
+      "speaker": "zushi",
+      "text": "Yes!",
+      "bbox": {
+        "x": 0.6845,
+        "y": 0.7412,
+        "w": 0.0655,
+        "h": 0.0256
+      },
+      "pauseAfterMs": 180,
+      "skip": false,
+      "dub_text": "[enthusiastic, eager] Yes!"
+    },
+    {
+      "id": "p01_06",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Zushi",
+      "layerName": "P5 - They're extraordinary",
+      "speaker": "zushi",
+      "text": "We have to agree that they're extraordinary!",
+      "bbox": {
+        "x": 0.6166,
+        "y": 0.8077,
+        "w": 0.1352,
+        "h": 0.0949
+      },
+      "pauseAfterMs": 320,
+      "skip": false,
+      "dub_text": "[excited, admiring] We have to agree that they're extraordinary!"
+    },
+    {
+      "id": "p01_07",
+      "panelIndex": 5,
+      "panelName": "Panel 6 - Wing",
+      "layerName": "P6 - Master",
+      "speaker": "zushi",
+      "text": "Master?",
+      "bbox": {
+        "x": 0.497,
+        "y": 0.7428,
+        "w": 0.0955,
+        "h": 0.0388
+      },
+      "pauseAfterMs": 300,
+      "skip": false,
+      "dub_text": "[puzzled, cautious] Master?"
+    },
+    {
+      "id": "p01_08",
+      "panelIndex": 6,
+      "panelName": "Panel 7 - Wing",
+      "layerName": "P7 - Too bad",
+      "speaker": "wing",
+      "text": "Too bad...",
+      "bbox": {
+        "x": 0.1124,
+        "y": 0.7408,
+        "w": 0.0721,
+        "h": 0.0408
+      },
+      "pauseAfterMs": 450,
+      "skip": false,
+      "dub_text": "[somber, quiet sigh] Too bad..."
+    }
+  ],
+  "page_02": [],
+  "page_03": [
+    {
+      "id": "p03_sfx_01",
+      "panelIndex": 5,
+      "panelName": "Panel 6 - Rumble",
+      "layerName": "P6 - SFX GOGO",
+      "speaker": "sfx",
+      "text": "GOGO",
+      "bbox": {
+        "x": 0.2951,
+        "y": 0.8522,
+        "w": 0.143,
+        "h": 0.0525
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    }
+  ],
+  "page_04": [
+    {
+      "id": "p04_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Gon",
+      "layerName": "P1 - What is this",
+      "speaker": "gon",
+      "text": "What is this? It's as if we're lost in a jungle among a lot of harmful people!!",
+      "bbox": {
+        "x": 0.7909,
+        "y": 0.0613,
+        "w": 0.1893,
+        "h": 0.0793
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[tense, uneasy] What is this? It's as if we're lost in a jungle among a lot of harmful people!"
+    },
+    {
+      "id": "p04_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Gon",
+      "layerName": "P1 - Whereas",
+      "speaker": "gon",
+      "text": "Whereas we're only in a mere corridor...",
+      "bbox": {
+        "x": 0.5745,
+        "y": 0.1114,
+        "w": 0.1298,
+        "h": 0.0657
+      },
+      "pauseAfterMs": 340,
+      "skip": false,
+      "dub_text": "[nervous, hushed] Whereas we're only in a mere corridor..."
+    },
+    {
+      "id": "p04_sfx_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Gon",
+      "layerName": "P1 - SFX GLOUPS",
+      "speaker": "sfx",
+      "text": "GLOUPS",
+      "bbox": {
+        "x": 0.5878,
+        "y": 0.2737,
+        "w": 0.0348,
+        "h": 0.0857
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p04_03",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Killua",
+      "layerName": "P4 - Come on",
+      "speaker": "killua",
+      "text": "Come on.",
+      "bbox": {
+        "x": 0.8498,
+        "y": 0.4391,
+        "w": 0.0925,
+        "h": 0.0468
+      },
+      "pauseAfterMs": 180,
+      "skip": false,
+      "dub_text": "[determined, sharp] Come on."
+    },
+    {
+      "id": "p04_04",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Killua",
+      "layerName": "P4 - Let's go",
+      "speaker": "killua",
+      "text": "Let's go!",
+      "bbox": {
+        "x": 0.604,
+        "y": 0.4555,
+        "w": 0.1123,
+        "h": 0.0605
+      },
+      "pauseAfterMs": 350,
+      "skip": false,
+      "dub_text": "[firm, urgent] Let's go!"
+    },
+    {
+      "id": "p04_sfx_02",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Killua",
+      "layerName": "P4 - SFX TIC",
+      "speaker": "sfx",
+      "text": "TIC",
+      "bbox": {
+        "x": 0.8269,
+        "y": 0.3818,
+        "w": 0.0739,
+        "h": 0.0412
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p04_sfx_03",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Gon and Killua",
+      "layerName": "P5 - SFX TAP 1",
+      "speaker": "sfx",
+      "text": "TAP",
+      "bbox": {
+        "x": 0.4616,
+        "y": 0.3838,
+        "w": 0.0871,
+        "h": 0.044
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p04_sfx_04",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Gon and Killua",
+      "layerName": "P5 - SFX TAP 2",
+      "speaker": "sfx",
+      "text": "TAP",
+      "bbox": {
+        "x": 0.4531,
+        "y": 0.7801,
+        "w": 0.0853,
+        "h": 0.0436
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p04_sfx_05",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Gon and Killua",
+      "layerName": "P5 - SFX TAP 3",
+      "speaker": "sfx",
+      "text": "TAP",
+      "bbox": {
+        "x": 0.3462,
+        "y": 0.8077,
+        "w": 0.1105,
+        "h": 0.0545
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p04_sfx_06",
+      "panelIndex": 5,
+      "panelName": "Panel 6 - Rumble",
+      "layerName": "P6 - SFX ZUUUUN",
+      "speaker": "sfx",
+      "text": "ZUUUUN",
+      "bbox": {
+        "x": 0.1184,
+        "y": 0.5144,
+        "w": 0.1502,
+        "h": 0.0485
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    }
+  ],
+  "page_05": [
+    {
+      "id": "p05_sfx_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Gon and Killua",
+      "layerName": "P1 - SFX ZUZUZUZUZ",
+      "speaker": "sfx",
+      "text": "ZUZUZUZUZ",
+      "bbox": {
+        "x": 0.4561,
+        "y": 0.2957,
+        "w": 0.2572,
+        "h": 0.0617
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p05_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Gon and Killua",
+      "layerName": "P1 - Argh",
+      "speaker": "killua",
+      "text": "Argh!!!",
+      "bbox": {
+        "x": 0.4916,
+        "y": 0.4039,
+        "w": 0.1075,
+        "h": 0.0549
+      },
+      "pauseAfterMs": 220,
+      "skip": false,
+      "dub_text": "[grunts in pain, startled] Argh!!"
+    },
+    {
+      "id": "p05_02",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Gon eye",
+      "layerName": "P2 - Impossible",
+      "speaker": "gon",
+      "text": "Impossible...!! We can't move forward!",
+      "bbox": {
+        "x": 0.866,
+        "y": 0.5505,
+        "w": 0.0913,
+        "h": 0.0641
+      },
+      "pauseAfterMs": 220,
+      "skip": false,
+      "dub_text": "[panicked, strained] Impossible!! We can't move forward!"
+    },
+    {
+      "id": "p05_03",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Gon eye",
+      "layerName": "P2 - We don't want",
+      "speaker": "gon",
+      "text": "We don't want to go forward!!",
+      "bbox": {
+        "x": 0.5649,
+        "y": 0.5401,
+        "w": 0.1027,
+        "h": 0.0901
+      },
+      "pauseAfterMs": 300,
+      "skip": false,
+      "dub_text": "[shaken, fearful] We don't want to go forward!!"
+    },
+    {
+      "id": "p05_04",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Gon and Killua",
+      "layerName": "P3 - A murdering energy",
+      "speaker": "killua",
+      "text": "A murdering energy!",
+      "bbox": {
+        "x": 0.4255,
+        "y": 0.5621,
+        "w": 0.1316,
+        "h": 0.0521
+      },
+      "pauseAfterMs": 220,
+      "skip": false,
+      "dub_text": "[alarmed, sharp] A murdering energy!"
+    },
+    {
+      "id": "p05_05",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Gon and Killua",
+      "layerName": "P3 - There's no doubt",
+      "speaker": "killua",
+      "text": "There's no doubt, it's directed against us!",
+      "bbox": {
+        "x": 0.1364,
+        "y": 0.5549,
+        "w": 0.149,
+        "h": 0.0657
+      },
+      "pauseAfterMs": 320,
+      "skip": false,
+      "dub_text": "[urgent, intense] There's no doubt—it's directed against us!"
+    },
+    {
+      "id": "p05_06",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Killua",
+      "layerName": "P4 - Hey who's there",
+      "speaker": "killua",
+      "text": "Hey!! Who's there?",
+      "bbox": {
+        "x": 0.75,
+        "y": 0.7757,
+        "w": 0.1778,
+        "h": 0.0985
+      },
+      "pauseAfterMs": 200,
+      "skip": false,
+      "dub_text": "[shouting fiercely] Hey!! Who's there?!"
+    },
+    {
+      "id": "p05_07",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Killua",
+      "layerName": "P4 - Show yourself",
+      "speaker": "killua",
+      "text": "Show yourself!!",
+      "bbox": {
+        "x": 0.128,
+        "y": 0.8213,
+        "w": 0.2193,
+        "h": 0.0613
+      },
+      "pauseAfterMs": 380,
+      "skip": false,
+      "dub_text": "[shouting, furious] Show yourself!!"
+    }
+  ],
+  "page_06": [
+    {
+      "id": "p06_sfx_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Receptionist",
+      "layerName": "P1 - SFX TAC",
+      "speaker": "sfx",
+      "text": "TAC",
+      "bbox": {
+        "x": 0.2662,
+        "y": 0.0894,
+        "w": 0.0901,
+        "h": 0.0436
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p06_sfx_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Receptionist",
+      "layerName": "P1 - SFX FUU",
+      "speaker": "sfx",
+      "text": "FUU",
+      "bbox": {
+        "x": 0.7043,
+        "y": 0.3622,
+        "w": 0.0595,
+        "h": 0.03
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p06_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Receptionist",
+      "layerName": "P1 - Gon-san and Killua-san",
+      "speaker": "receptionist",
+      "text": "Gon-san and Killua-san, are you not? The reception is on the other side.",
+      "bbox": {
+        "x": 0.208,
+        "y": 0.2308,
+        "w": 0.1712,
+        "h": 0.0929
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[polite, poised] Gon-san and Killua-san, are you not? The reception is on the other side."
+    },
+    {
+      "id": "p06_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Receptionist",
+      "layerName": "P1 - Please register",
+      "speaker": "receptionist",
+      "text": "Please register today for the matches on the 200th floor.",
+      "bbox": {
+        "x": 0.104,
+        "y": 0.3446,
+        "w": 0.1688,
+        "h": 0.0973
+      },
+      "pauseAfterMs": 300,
+      "skip": false,
+      "dub_text": "[courteous, crisp] Please register today for the matches on the 200th floor."
+    },
+    {
+      "id": "p06_03",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Receptionist",
+      "layerName": "P2 - You have until midnight",
+      "speaker": "receptionist",
+      "text": "You have until midnight tonight. Please respect this timetable or else your registration will be refused.",
+      "bbox": {
+        "x": 0.2711,
+        "y": 0.4868,
+        "w": 0.1809,
+        "h": 0.137
+      },
+      "pauseAfterMs": 340,
+      "skip": false,
+      "dub_text": "[polite, firm] You have until midnight tonight. Please respect this timetable, or else your registration will be refused."
+    },
+    {
+      "id": "p06_sfx_03",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Receptionist",
+      "layerName": "P2 - SFX GOGO",
+      "speaker": "sfx",
+      "text": "GOGO",
+      "bbox": {
+        "x": 0.7037,
+        "y": 0.6094,
+        "w": 0.1135,
+        "h": 0.0416
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p06_sfx_04",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Clock",
+      "layerName": "P3 - SFX BIP",
+      "speaker": "sfx",
+      "text": "BIP",
+      "bbox": {
+        "x": 0.9063,
+        "y": 0.8582,
+        "w": 0.036,
+        "h": 0.0557
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p06_04",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Receptionist",
+      "layerName": "P4 - Actually 172 candidates",
+      "speaker": "receptionist",
+      "text": "Actually, 172 candidates are registered on the 200th floor and are waiting.",
+      "bbox": {
+        "x": 0.4712,
+        "y": 0.7957,
+        "w": 0.1833,
+        "h": 0.0973
+      },
+      "pauseAfterMs": 280,
+      "skip": false,
+      "dub_text": "[composed, smooth] Actually, 172 candidates are registered on the 200th floor and are waiting."
+    },
+    {
+      "id": "p06_05",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Receptionist",
+      "layerName": "P4 - Moreover",
+      "speaker": "receptionist",
+      "text": "Moreover, weapons are allowed from this floor up. You're free to carry some.",
+      "bbox": {
+        "x": 0.0872,
+        "y": 0.7472,
+        "w": 0.1754,
+        "h": 0.0973
+      },
+      "pauseAfterMs": 360,
+      "skip": false,
+      "dub_text": "[calm, matter-of-fact] Moreover, weapons are allowed from this floor up. You're free to carry some."
+    }
+  ],
+  "page_07": [
+    {
+      "id": "p07_01",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Gon and Killua",
+      "layerName": "P2 - This energy",
+      "speaker": "gon",
+      "text": "This energy... Could it be her?",
+      "bbox": {
+        "x": 0.4069,
+        "y": 0.0577,
+        "w": 0.1147,
+        "h": 0.0697
+      },
+      "pauseAfterMs": 220,
+      "skip": false,
+      "dub_text": "[whispering, tense] This energy... Could it be her?"
+    },
+    {
+      "id": "p07_02",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Gon and Killua",
+      "layerName": "P2 - I don't know",
+      "speaker": "killua",
+      "text": "I don't know.",
+      "bbox": {
+        "x": 0.0944,
+        "y": 0.0701,
+        "w": 0.1009,
+        "h": 0.0424
+      },
+      "pauseAfterMs": 320,
+      "skip": false,
+      "dub_text": "[whispering, wary] I don't know."
+    },
+    {
+      "id": "p07_03",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Receptionist",
+      "layerName": "P3 - Another thing",
+      "speaker": "receptionist",
+      "text": "Another thing: from now on, you won't be given any more rewards.",
+      "bbox": {
+        "x": 0.756,
+        "y": 0.3185,
+        "w": 0.1881,
+        "h": 0.1017
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "[polite, serene] Another thing: from now on, you won't be given any more rewards."
+    },
+    {
+      "id": "p07_04",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Receptionist",
+      "layerName": "P3 - Fights are now",
+      "speaker": "receptionist",
+      "text": "Fights are now on honor, and the participation gives only personal satisfaction.",
+      "bbox": {
+        "x": 0.0908,
+        "y": 0.3285,
+        "w": 0.2241,
+        "h": 0.0829
+      },
+      "pauseAfterMs": 320,
+      "skip": false,
+      "dub_text": "[composed, faintly amused] Fights are now on honor, and the participation gives only personal satisfaction."
+    },
+    {
+      "id": "p07_05",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Gon and Killua",
+      "layerName": "P4 - Look",
+      "speaker": "gon",
+      "text": "Look!",
+      "bbox": {
+        "x": 0.6707,
+        "y": 0.512,
+        "w": 0.0805,
+        "h": 0.0264
+      },
+      "pauseAfterMs": 350,
+      "skip": false,
+      "dub_text": "[gasps, urgent] Look!"
+    },
+    {
+      "id": "p07_sfx_01",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Gon and Killua",
+      "layerName": "P4 - SFX exclamation",
+      "speaker": "sfx",
+      "text": "!",
+      "bbox": {
+        "x": 0.8336,
+        "y": 0.496,
+        "w": 0.0468,
+        "h": 0.0372
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p07_sfx_02",
+      "panelIndex": 5,
+      "panelName": "Panel 6 - Hand",
+      "layerName": "P6 - SFX TIC",
+      "speaker": "sfx",
+      "text": "TIC",
+      "bbox": {
+        "x": 0.1394,
+        "y": 0.6939,
+        "w": 0.0667,
+        "h": 0.0376
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p07_sfx_03",
+      "panelIndex": 6,
+      "panelName": "Panel 7 - Gon and Killua",
+      "layerName": "P7 - SFX double exclamation",
+      "speaker": "sfx",
+      "text": "!!",
+      "bbox": {
+        "x": 0.458,
+        "y": 0.8213,
+        "w": 0.1358,
+        "h": 0.0877
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    }
+  ],
+  "page_08": [
+    {
+      "id": "p08_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Hisoka",
+      "layerName": "P1 - Hisoka",
+      "speaker": "gon",
+      "text": "Hisoka!!!?",
+      "bbox": {
+        "x": 0.1509,
+        "y": 0.0954,
+        "w": 0.0673,
+        "h": 0.1526
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[shocked, shouting] Hisoka?!"
+    },
+    {
+      "id": "p08_sfx_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Hisoka",
+      "layerName": "P1 - SFX TADAN",
+      "speaker": "sfx",
+      "text": "TADAN",
+      "bbox": {
+        "x": 0.2338,
+        "y": 0.4243,
+        "w": 0.164,
+        "h": 0.0633
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p08_02",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Hisoka",
+      "layerName": "P2 - What are you doing here",
+      "speaker": "killua",
+      "text": "What are you doing here?",
+      "bbox": {
+        "x": 0.8281,
+        "y": 0.6915,
+        "w": 0.137,
+        "h": 0.0561
+      },
+      "pauseAfterMs": 320,
+      "skip": false,
+      "dub_text": "[startled, tense] What are you doing here?!"
+    },
+    {
+      "id": "p08_03",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Hisoka",
+      "layerName": "P2 - Why so surprised",
+      "speaker": "hisoka",
+      "text": "Why so surprised? I love fights, and this is the capital of fights.",
+      "bbox": {
+        "x": 0.2837,
+        "y": 0.6787,
+        "w": 0.1742,
+        "h": 0.1017
+      },
+      "pauseAfterMs": 340,
+      "skip": false,
+      "dub_text": "[chuckles softly, amused, theatrical] Why so surprised? I love fights... and this is the capital of fights."
+    },
+    {
+      "id": "p08_04",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Hisoka",
+      "layerName": "P2 - I should be the one",
+      "speaker": "hisoka",
+      "text": "I should be the one asking you, shouldn't I?",
+      "bbox": {
+        "x": 0.2879,
+        "y": 0.875,
+        "w": 0.1598,
+        "h": 0.0713
+      },
+      "pauseAfterMs": 450,
+      "skip": false,
+      "dub_text": "[playful, teasing, sinister] I should be the one asking you... shouldn't I?"
+    }
+  ],
+  "page_09": [
+    {
+      "id": "p09_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Hisoka",
+      "layerName": "P1 - It's not just a coincidence",
+      "speaker": "hisoka",
+      "text": "It's not just a coincidence, I was waiting for you.",
+      "bbox": {
+        "x": 0.4922,
+        "y": 0.0401,
+        "w": 0.1568,
+        "h": 0.0973
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[amused] It's not just a coincidence, I was waiting for you."
+    },
+    {
+      "id": "p09_02",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Hand",
+      "layerName": "P3 - You obtained your tickets",
+      "speaker": "hisoka",
+      "text": "You obtained your flying tickets thanks to the electronic network, didn't you?",
+      "bbox": {
+        "x": 0.7765,
+        "y": 0.272,
+        "w": 0.1839,
+        "h": 0.1142
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "[sly] You obtained your flying tickets thanks to the electronic network, didn't you?"
+    },
+    {
+      "id": "p09_03",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Hand",
+      "layerName": "P3 - With some manipulation",
+      "speaker": "hisoka",
+      "text": "With some manipulation, it's easy to find where, when, and how someone moves.",
+      "bbox": {
+        "x": 0.1124,
+        "y": 0.2684,
+        "w": 0.1863,
+        "h": 0.1142
+      },
+      "pauseAfterMs": 280,
+      "skip": false,
+      "dub_text": "[playful] With some manipulation, it's easy to find where, when, and how someone moves."
+    },
+    {
+      "id": "p09_04",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Hisoka",
+      "layerName": "P4 - Next I used a private plane",
+      "speaker": "hisoka",
+      "text": "Next, I used a private plane and arrived before you at the airport, where I followed you.",
+      "bbox": {
+        "x": 0.5667,
+        "y": 0.4343,
+        "w": 0.1646,
+        "h": 0.1138
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "Next, I used a private plane and arrived before you at the airport, where I followed you."
+    },
+    {
+      "id": "p09_05",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Hisoka",
+      "layerName": "P4 - I was thinking",
+      "speaker": "hisoka",
+      "text": "I was thinking you would come here.",
+      "bbox": {
+        "x": 0.5679,
+        "y": 0.6034,
+        "w": 0.1412,
+        "h": 0.0697
+      },
+      "pauseAfterMs": 280,
+      "skip": false,
+      "dub_text": "[amused] I was thinking you would come here."
+    },
+    {
+      "id": "p09_06",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Hisoka",
+      "layerName": "P5 - But",
+      "speaker": "hisoka",
+      "text": "But...",
+      "bbox": {
+        "x": 0.4736,
+        "y": 0.4668,
+        "w": 0.0739,
+        "h": 0.0264
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[quietly] But..."
+    },
+    {
+      "id": "p09_07",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Hisoka",
+      "layerName": "P5 - As an elder",
+      "speaker": "hisoka",
+      "text": "As an elder, I'm gonna teach you something.",
+      "bbox": {
+        "x": 0.0775,
+        "y": 0.4624,
+        "w": 0.1917,
+        "h": 0.0541
+      },
+      "pauseAfterMs": 280,
+      "skip": false,
+      "dub_text": "[theatrical] As an elder, I'm gonna teach you something."
+    },
+    {
+      "id": "p09_08",
+      "panelIndex": 5,
+      "panelName": "Panel 6 - Gon and Killua",
+      "layerName": "P6 - It's still too soon",
+      "speaker": "hisoka",
+      "text": "It's still too soon...",
+      "bbox": {
+        "x": 0.4075,
+        "y": 0.6258,
+        "w": 0.128,
+        "h": 0.0585
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[sinister] It's still too soon..."
+    },
+    {
+      "id": "p09_09",
+      "panelIndex": 6,
+      "panelName": "Panel 7 - Hisoka",
+      "layerName": "P7 - For you to walk",
+      "speaker": "hisoka",
+      "text": "For you to walk on the ground of this floor.",
+      "bbox": {
+        "x": 0.0914,
+        "y": 0.7821,
+        "w": 0.1628,
+        "h": 0.0725
+      },
+      "pauseAfterMs": 420,
+      "skip": false,
+      "dub_text": "[menacing] For you to walk on the ground of this floor."
+    },
+    {
+      "id": "p09_sfx_01",
+      "panelIndex": 6,
+      "panelName": "Panel 7 - Hisoka",
+      "layerName": "P7 - SFX SHUT",
+      "speaker": "sfx",
+      "text": "SHUT",
+      "bbox": {
+        "x": 0.1256,
+        "y": 0.9303,
+        "w": 0.0817,
+        "h": 0.0416
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    }
+  ],
+  "page_10": [
+    {
+      "id": "p10_sfx_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Gon and Killua",
+      "layerName": "P1 - SFX FIUT",
+      "speaker": "sfx",
+      "text": "FIUT",
+      "bbox": {
+        "x": 0.5757,
+        "y": 0.0509,
+        "w": 0.1334,
+        "h": 0.0565
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p10_sfx_02",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Receptionist",
+      "layerName": "P2 - Question 1",
+      "speaker": "sfx",
+      "text": "?",
+      "bbox": {
+        "x": 0.4435,
+        "y": 0.1086,
+        "w": 0.0462,
+        "h": 0.0364
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p10_sfx_03",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Receptionist",
+      "layerName": "P2 - Question 2",
+      "speaker": "sfx",
+      "text": "?",
+      "bbox": {
+        "x": 0.1016,
+        "y": 0.097,
+        "w": 0.0462,
+        "h": 0.0364
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p10_01",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Hisoka",
+      "layerName": "P3 - As for the size of the pit",
+      "speaker": "hisoka",
+      "text": "As for the size of the pit you have to cross, it only depends on you.",
+      "bbox": {
+        "x": 0.3792,
+        "y": 0.2352,
+        "w": 0.1466,
+        "h": 0.0881
+      },
+      "pauseAfterMs": 300,
+      "skip": false,
+      "dub_text": "[smug] As for the size of the pit you have to cross, it only depends on you."
+    },
+    {
+      "id": "p10_02",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Hisoka",
+      "layerName": "P5 - Come back another time",
+      "speaker": "hisoka",
+      "text": "Come back another time.",
+      "bbox": {
+        "x": 0.8215,
+        "y": 0.6735,
+        "w": 0.1153,
+        "h": 0.0713
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "[dismissive] Come back another time."
+    },
+    {
+      "id": "p10_03",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Hisoka",
+      "layerName": "P5 - But now it's too soon",
+      "speaker": "hisoka",
+      "text": "But now, it's too soon.",
+      "bbox": {
+        "x": 0.5259,
+        "y": 0.6731,
+        "w": 0.1171,
+        "h": 0.0561
+      },
+      "pauseAfterMs": 320,
+      "skip": false,
+      "dub_text": "[sinister] But now, it's too soon."
+    },
+    {
+      "id": "p10_04",
+      "panelIndex": 5,
+      "panelName": "Panel 6 - Killua",
+      "layerName": "P6 - Are you kidding",
+      "speaker": "killua",
+      "text": "Are you kidding?!",
+      "bbox": {
+        "x": 0.3882,
+        "y": 0.6815,
+        "w": 0.1232,
+        "h": 0.0408
+      },
+      "pauseAfterMs": 220,
+      "skip": false,
+      "dub_text": "[angry] Are you kidding?!"
+    },
+    {
+      "id": "p10_05",
+      "panelIndex": 5,
+      "panelName": "Panel 6 - Killua",
+      "layerName": "P6 - We've made it to here",
+      "speaker": "killua",
+      "text": "We've made it to here...",
+      "bbox": {
+        "x": 0.0751,
+        "y": 0.6731,
+        "w": 0.1442,
+        "h": 0.0585
+      },
+      "pauseAfterMs": 340,
+      "skip": false,
+      "dub_text": "[frustrated] We've made it to here..."
+    },
+    {
+      "id": "p10_sfx_04",
+      "panelIndex": 7,
+      "panelName": "Panel 8 - Killua",
+      "layerName": "P8 - SFX dots",
+      "speaker": "sfx",
+      "text": "!!.....",
+      "bbox": {
+        "x": 0.4027,
+        "y": 0.8217,
+        "w": 0.0775,
+        "h": 0.0717
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    }
+  ],
+  "page_11": [
+    {
+      "id": "p11_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Hisoka",
+      "layerName": "P1 - You won't pass",
+      "speaker": "hisoka",
+      "text": "You won't pass.",
+      "bbox": {
+        "x": 0.7747,
+        "y": 0.2468,
+        "w": 0.0955,
+        "h": 0.0637
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[cold] You won't pass."
+    },
+    {
+      "id": "p11_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Hisoka",
+      "layerName": "P1 - Actually you can't pass",
+      "speaker": "hisoka",
+      "text": "Actually, you can't pass.",
+      "bbox": {
+        "x": 0.1346,
+        "y": 0.2632,
+        "w": 0.1448,
+        "h": 0.0637
+      },
+      "pauseAfterMs": 300,
+      "skip": false,
+      "dub_text": "[amused] Actually, you can't pass."
+    },
+    {
+      "id": "p11_sfx_01",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Gon and Killua",
+      "layerName": "P2 - SFX ZOOOM",
+      "speaker": "sfx",
+      "text": "ZOOOM",
+      "bbox": {
+        "x": 0.8233,
+        "y": 0.5713,
+        "w": 0.1592,
+        "h": 0.0489
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p11_03",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Gon and Killua",
+      "layerName": "P2 - Aargh",
+      "speaker": "gon",
+      "text": "Aargh...",
+      "bbox": {
+        "x": 0.6184,
+        "y": 0.8414,
+        "w": 0.0426,
+        "h": 0.1146
+      },
+      "pauseAfterMs": 220,
+      "skip": false,
+      "dub_text": "[groans] Aargh..."
+    },
+    {
+      "id": "p11_04",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Killua",
+      "layerName": "P3 - But",
+      "speaker": "killua",
+      "text": "But...",
+      "bbox": {
+        "x": 0.3684,
+        "y": 0.5894,
+        "w": 0.045,
+        "h": 0.1606
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "[strained] But..."
+    },
+    {
+      "id": "p11_05",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Gon",
+      "layerName": "P4 - What is that",
+      "speaker": "gon",
+      "text": "What is that?!",
+      "bbox": {
+        "x": 0.0914,
+        "y": 0.8021,
+        "w": 0.1196,
+        "h": 0.113
+      },
+      "pauseAfterMs": 360,
+      "skip": false,
+      "dub_text": "[panicked] What is that?!"
+    }
+  ],
+  "page_12": [
+    {
+      "id": "p12_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Gon and Killua",
+      "layerName": "P1 - Don't insist",
+      "speaker": "wing",
+      "text": "Don't insist.",
+      "bbox": {
+        "x": 0.7723,
+        "y": 0.1438,
+        "w": 0.1099,
+        "h": 0.0481
+      },
+      "pauseAfterMs": 220,
+      "skip": false,
+      "dub_text": "[urgent] Don't insist."
+    },
+    {
+      "id": "p12_02",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Gon and Killua",
+      "layerName": "P2 - In front of his Nen",
+      "speaker": "wing",
+      "text": "In front of his Nen, you have almost no defense.",
+      "bbox": {
+        "x": 0.5842,
+        "y": 0.4427,
+        "w": 0.1526,
+        "h": 0.0905
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[serious] In front of his Nen, you have almost no defense."
+    },
+    {
+      "id": "p12_03",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Wing",
+      "layerName": "P3 - You're like someone",
+      "speaker": "wing",
+      "text": "You're like someone in the ice flow who asks himself why he is so cold...",
+      "bbox": {
+        "x": 0.4033,
+        "y": 0.4515,
+        "w": 0.1646,
+        "h": 0.1142
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "You're like someone in the ice flow who asks himself why he is so cold..."
+    },
+    {
+      "id": "p12_04",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Wing",
+      "layerName": "P3 - If you make your body",
+      "speaker": "wing",
+      "text": "If you make your body and spirit endure any more than this, you'll inevitably die.",
+      "bbox": {
+        "x": 0.092,
+        "y": 0.4403,
+        "w": 0.1436,
+        "h": 0.1406
+      },
+      "pauseAfterMs": 300,
+      "skip": false,
+      "dub_text": "[stern] If you make your body and spirit endure any more than this, you'll inevitably die."
+    },
+    {
+      "id": "p12_05",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Killua",
+      "layerName": "P4 - You're saying it's some Nen",
+      "speaker": "killua",
+      "text": "You're saying it's some \"Nen,\" aren't you?! That he only has to think \"you won't pass\" and the result is that?! Liar!!",
+      "bbox": {
+        "x": 0.714,
+        "y": 0.6138,
+        "w": 0.2644,
+        "h": 0.1658
+      },
+      "pauseAfterMs": 280,
+      "skip": false,
+      "dub_text": "[annoyed] You're saying it's some \"Nen,\" aren't you?! That he only has to think \"you won't pass\" and the result is that?! Liar!!"
+    },
+    {
+      "id": "p12_06",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Killua",
+      "layerName": "P4 - Well I admit I lied",
+      "speaker": "wing",
+      "text": "Well, I admit I lied.",
+      "bbox": {
+        "x": 0.1178,
+        "y": 0.6727,
+        "w": 0.1742,
+        "h": 0.0436
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "[sheepish] Well, I admit I lied."
+    },
+    {
+      "id": "p12_07",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Gon and Killua",
+      "layerName": "P5 - I didn't doubt it",
+      "speaker": "gon",
+      "text": "I didn't doubt it.",
+      "bbox": {
+        "x": 0.7061,
+        "y": 0.9283,
+        "w": 0.1075,
+        "h": 0.0456
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[deadpan] I didn't doubt it."
+    },
+    {
+      "id": "p12_08",
+      "panelIndex": 5,
+      "panelName": "Panel 6 - Wing",
+      "layerName": "P6 - I'm going to explain",
+      "speaker": "wing",
+      "text": "I'm going to explain the real \"Nen\" to you.",
+      "bbox": {
+        "x": 0.375,
+        "y": 0.8249,
+        "w": 0.134,
+        "h": 0.0829
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "[serious] I'm going to explain the real Nen to you."
+    },
+    {
+      "id": "p12_09",
+      "panelIndex": 5,
+      "panelName": "Panel 6 - Wing",
+      "layerName": "P6 - But let's start by leaving",
+      "speaker": "wing",
+      "text": "But, let's start by leaving this place.",
+      "bbox": {
+        "x": 0.0805,
+        "y": 0.8337,
+        "w": 0.1496,
+        "h": 0.0745
+      },
+      "pauseAfterMs": 380,
+      "skip": false,
+      "dub_text": "But, let's start by leaving this place."
+    }
+  ],
+  "page_13": [
+    {
+      "id": "p13_sfx_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Clock",
+      "layerName": "P1 - SFX BIP",
+      "speaker": "sfx",
+      "text": "BIP",
+      "bbox": {
+        "x": 0.7037,
+        "y": 0.2849,
+        "w": 0.0985,
+        "h": 0.0501
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p13_01",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Gon",
+      "layerName": "P3 - If today",
+      "speaker": "gon",
+      "text": "If today...",
+      "bbox": {
+        "x": 0.476,
+        "y": 0.2472,
+        "w": 0.0997,
+        "h": 0.0436
+      },
+      "pauseAfterMs": 180,
+      "skip": false,
+      "dub_text": "[hesitant] If today..."
+    },
+    {
+      "id": "p13_02",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Gon",
+      "layerName": "P4 - We could not register",
+      "speaker": "gon",
+      "text": "We could not register, what would happen?",
+      "bbox": {
+        "x": 0.7873,
+        "y": 0.4131,
+        "w": 0.1706,
+        "h": 0.0713
+      },
+      "pauseAfterMs": 280,
+      "skip": false,
+      "dub_text": "[curious] We could not register, what would happen?"
+    },
+    {
+      "id": "p13_03",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Gon",
+      "layerName": "P4 - You Gon would have to restart",
+      "speaker": "receptionist",
+      "text": "You, Gon, would have to restart from the 1st floor.",
+      "bbox": {
+        "x": 0.3504,
+        "y": 0.3982,
+        "w": 0.1664,
+        "h": 0.0941
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[polite] You, Gon, would have to restart from the 1st floor."
+    },
+    {
+      "id": "p13_04",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Gon",
+      "layerName": "P4 - But",
+      "speaker": "receptionist",
+      "text": "But...",
+      "bbox": {
+        "x": 0.0878,
+        "y": 0.3999,
+        "w": 0.0781,
+        "h": 0.0276
+      },
+      "pauseAfterMs": 220,
+      "skip": false,
+      "dub_text": "But..."
+    },
+    {
+      "id": "p13_05",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Receptionist",
+      "layerName": "P5 - But question",
+      "speaker": "gon",
+      "text": "But?",
+      "bbox": {
+        "x": 0.7518,
+        "y": 0.6086,
+        "w": 0.0841,
+        "h": 0.0284
+      },
+      "pauseAfterMs": 220,
+      "skip": false,
+      "dub_text": "[curious] But?"
+    },
+    {
+      "id": "p13_06",
+      "panelIndex": 5,
+      "panelName": "Panel 6 - Receptionist",
+      "layerName": "P6 - Killua has already refused",
+      "speaker": "receptionist",
+      "text": "Killua has already refused the registration once...",
+      "bbox": {
+        "x": 0.5775,
+        "y": 0.6026,
+        "w": 0.1562,
+        "h": 0.0829
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "Killua has already refused the registration once..."
+    },
+    {
+      "id": "p13_07",
+      "panelIndex": 5,
+      "panelName": "Panel 6 - Receptionist",
+      "layerName": "P6 - To do so again",
+      "speaker": "receptionist",
+      "text": "To do so again would be considered an opposition of the registration...",
+      "bbox": {
+        "x": 0.3906,
+        "y": 0.5974,
+        "w": 0.1827,
+        "h": 0.1017
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "To do so again would be considered an opposition of the registration..."
+    },
+    {
+      "id": "p13_08",
+      "panelIndex": 5,
+      "panelName": "Panel 6 - Receptionist",
+      "layerName": "P6 - And registering again",
+      "speaker": "receptionist",
+      "text": "And registering again would become impossible for him.",
+      "bbox": {
+        "x": 0.3906,
+        "y": 0.8374,
+        "w": 0.152,
+        "h": 0.0949
+      },
+      "pauseAfterMs": 320,
+      "skip": false,
+      "dub_text": "[firm] And registering again would become impossible for him."
+    },
+    {
+      "id": "p13_09",
+      "panelIndex": null,
+      "panelName": "",
+      "layerName": "P8 - Whatever we shouldn't stay",
+      "speaker": "killua",
+      "text": "Whatever, we shouldn't stay here.",
+      "bbox": {
+        "x": 0.0733,
+        "y": 0.8085,
+        "w": 0.1526,
+        "h": 0.0505
+      },
+      "pauseAfterMs": 380,
+      "skip": false,
+      "dub_text": "[defensive] Whatever, we shouldn't stay here."
+    }
+  ],
+  "page_14": [
+    {
+      "id": "p14_01",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Wing",
+      "layerName": "P2 - This is Nen",
+      "speaker": "wing",
+      "text": "This is \"Nen\".",
+      "bbox": {
+        "x": 0.3137,
+        "y": 0.1286,
+        "w": 0.1033,
+        "h": 0.0424
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[serious] This is Nen."
+    },
+    {
+      "id": "p14_02",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Wing",
+      "layerName": "P2 - Nen",
+      "speaker": "gon",
+      "text": "Nen...",
+      "bbox": {
+        "x": 0.1244,
+        "y": 0.3426,
+        "w": 0.0799,
+        "h": 0.0268
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[awed] Nen..."
+    },
+    {
+      "id": "p14_03",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Wing",
+      "layerName": "P3 - It's the ability",
+      "speaker": "wing",
+      "text": "It's the ability to freely control the life energy, also called \"aura\", that flows from our body.",
+      "bbox": {
+        "x": 0.711,
+        "y": 0.5273,
+        "w": 0.247,
+        "h": 0.1085
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p14_04",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Ten aura",
+      "layerName": "P4 - Everyone gives off",
+      "speaker": "wing",
+      "text": "Everyone gives off a small part of this energy, but usually it just leaks out uncontrolled.",
+      "bbox": {
+        "x": 0.7278,
+        "y": 0.7765,
+        "w": 0.2181,
+        "h": 0.1065
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p14_05",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Ten aura",
+      "layerName": "P4 - We call the technique Ten",
+      "speaker": "wing",
+      "text": "We call the technique that lets us control it \"Ten\". With it, we strengthen our body and greatly protect it from aging.",
+      "bbox": {
+        "x": 0.089,
+        "y": 0.7801,
+        "w": 0.2409,
+        "h": 0.1386
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    }
+  ],
+  "page_15": [
+    {
+      "id": "p15_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - Zetsu is the technique",
+      "speaker": "wing",
+      "text": "\"Zetsu\" is the technique that lets you shut off your aura.",
+      "bbox": {
+        "x": 0.8155,
+        "y": 0.0673,
+        "w": 0.152,
+        "h": 0.0717
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p15_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - It's useful",
+      "speaker": "wing",
+      "text": "It's useful, for example, when we want to erase any trace of our presence, or recover from fatigue.",
+      "bbox": {
+        "x": 0.5505,
+        "y": 0.0505,
+        "w": 0.1634,
+        "h": 0.1166
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p15_sfx_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - SFX SSS",
+      "speaker": "sfx",
+      "text": "SSS...",
+      "bbox": {
+        "x": 0.8528,
+        "y": 0.2408,
+        "w": 0.0703,
+        "h": 0.028
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p15_03",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Wing",
+      "layerName": "P2 - Ren is the technique",
+      "speaker": "wing",
+      "text": "\"Ren\" is the technique that lets your aura expand in exceptional situations.",
+      "bbox": {
+        "x": 0.3708,
+        "y": 0.0701,
+        "w": 0.1628,
+        "h": 0.0881
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p15_sfx_02",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Gon and Killua",
+      "layerName": "P3 - SFX double exclamation",
+      "speaker": "sfx",
+      "text": "!!",
+      "bbox": {
+        "x": 0.4652,
+        "y": 0.246,
+        "w": 0.0709,
+        "h": 0.0464
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p15_04",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Gon and Killua",
+      "layerName": "P5 - Did you feel that",
+      "speaker": "wing",
+      "text": "Did you feel that?",
+      "bbox": {
+        "x": 0.872,
+        "y": 0.6414,
+        "w": 0.0943,
+        "h": 0.0505
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "Did you feel that?"
+    },
+    {
+      "id": "p15_05",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Gon and Killua",
+      "layerName": "P5 - Yes I felt a little pressure",
+      "speaker": "gon",
+      "text": "Yes... I felt a little pressure...",
+      "bbox": {
+        "x": 0.5775,
+        "y": 0.641,
+        "w": 0.1466,
+        "h": 0.0569
+      },
+      "pauseAfterMs": 220,
+      "skip": false,
+      "dub_text": "[thoughtful] Yes... I felt a little pressure..."
+    },
+    {
+      "id": "p15_06",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Gon and Killua",
+      "layerName": "P5 - But it wasn't bad",
+      "speaker": "killua",
+      "text": "But it wasn't anything bad...",
+      "bbox": {
+        "x": 0.8155,
+        "y": 0.8534,
+        "w": 0.1298,
+        "h": 0.0725
+      },
+      "pauseAfterMs": 280,
+      "skip": false,
+      "dub_text": "[calm] But it wasn't anything bad..."
+    },
+    {
+      "id": "p15_07",
+      "panelIndex": 5,
+      "panelName": "Panel 6 - Wing",
+      "layerName": "P6 - Because I did not want to hurt you",
+      "speaker": "wing",
+      "text": "Because I didn't want to hurt you.",
+      "bbox": {
+        "x": 0.4363,
+        "y": 0.645,
+        "w": 0.1226,
+        "h": 0.0685
+      },
+      "pauseAfterMs": 280,
+      "skip": false,
+      "dub_text": "Because I didn't want to hurt you."
+    },
+    {
+      "id": "p15_08",
+      "panelIndex": 5,
+      "panelName": "Panel 6 - Wing",
+      "layerName": "P6 - To me it is the sensitivity",
+      "speaker": "wing",
+      "text": "To me, it's the incredible sensitivity they show that surprises me.",
+      "bbox": {
+        "x": 0.0793,
+        "y": 0.6454,
+        "w": 0.1496,
+        "h": 0.0813
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[impressed] To me, it's the incredible sensitivity they show that surprises me."
+    },
+    {
+      "id": "p15_09",
+      "panelIndex": null,
+      "panelName": "",
+      "layerName": "P7 - The environment we grow up in",
+      "speaker": "wing",
+      "text": "The environment we grow up in is probably important.",
+      "bbox": {
+        "x": 0.3227,
+        "y": 0.8526,
+        "w": 0.2151,
+        "h": 0.0713
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p15_10",
+      "panelIndex": null,
+      "panelName": "",
+      "layerName": "P7 - And many things also depend",
+      "speaker": "wing",
+      "text": "And many things also depend on each person's personality.",
+      "bbox": {
+        "x": 0.0962,
+        "y": 0.845,
+        "w": 0.1959,
+        "h": 0.0865
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    }
+  ],
+  "page_16": [
+    {
+      "id": "p16_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - Aura is the energy",
+      "speaker": "wing",
+      "text": "Aura is the energy that flows from the human body. That's why we can use it on other people, to make better use of it.",
+      "bbox": {
+        "x": 0.7182,
+        "y": 0.0601,
+        "w": 0.2211,
+        "h": 0.1202
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p16_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - For better and for worse",
+      "speaker": "wing",
+      "text": "In both the good and bad sense of the word.",
+      "bbox": {
+        "x": 0.1394,
+        "y": 0.0733,
+        "w": 0.1893,
+        "h": 0.0773
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p16_03",
+      "panelIndex": 1,
+      "panelName": "Panel 3 - Gon and Killua",
+      "layerName": "P2 - If an evil spirit",
+      "speaker": "wing",
+      "text": "If an evil spirit attacks a defenseless person...",
+      "bbox": {
+        "x": 0.8233,
+        "y": 0.2809,
+        "w": 0.1466,
+        "h": 0.0597
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p16_04",
+      "panelIndex": 1,
+      "panelName": "Panel 3 - Gon and Killua",
+      "layerName": "P2 - It can kill them",
+      "speaker": "wing",
+      "text": "It can kill them with its aura alone.",
+      "bbox": {
+        "x": 0.5433,
+        "y": 0.2584,
+        "w": 0.1364,
+        "h": 0.0905
+      },
+      "pauseAfterMs": 300,
+      "skip": false,
+      "dub_text": "[grim] It can kill them with its aura alone."
+    },
+    {
+      "id": "p16_05",
+      "panelIndex": 2,
+      "panelName": "Panel 4 - Wing",
+      "layerName": "P4 - There is only one way",
+      "speaker": "wing",
+      "text": "There's only one way to protect your body from Nen users...",
+      "bbox": {
+        "x": 0.3816,
+        "y": 0.266,
+        "w": 0.146,
+        "h": 0.0753
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p16_06",
+      "panelIndex": 2,
+      "panelName": "Panel 4 - Wing",
+      "layerName": "P4 - Use Nen as well",
+      "speaker": "wing",
+      "text": "Use \"Nen\" as well...",
+      "bbox": {
+        "x": 0.0643,
+        "y": 0.2829,
+        "w": 0.1358,
+        "h": 0.0637
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p16_07",
+      "panelIndex": 2,
+      "panelName": "Panel 4 - Wing",
+      "layerName": "P4 - And protect ourselves",
+      "speaker": "wing",
+      "text": "And protect ourselves with \"Ten\".",
+      "bbox": {
+        "x": 0.0836,
+        "y": 0.4535,
+        "w": 0.1652,
+        "h": 0.0585
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p16_08",
+      "panelIndex": 3,
+      "panelName": "Panel 5 - Shoes",
+      "layerName": "P5 - We repel the aura",
+      "speaker": "wing",
+      "text": "We repel the opposing aura with our own.",
+      "bbox": {
+        "x": 0.75,
+        "y": 0.621,
+        "w": 0.2019,
+        "h": 0.0605
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p16_09",
+      "panelIndex": 3,
+      "panelName": "Panel 5 - Shoes",
+      "layerName": "P5 - Otherwise",
+      "speaker": "wing",
+      "text": "Otherwise...",
+      "bbox": {
+        "x": 0.0902,
+        "y": 0.6374,
+        "w": 0.173,
+        "h": 0.0276
+      },
+      "pauseAfterMs": 300,
+      "skip": false,
+      "dub_text": "[somber] Otherwise..."
+    },
+    {
+      "id": "p16_sfx_01",
+      "panelIndex": 3,
+      "panelName": "Panel 5 - Shoes",
+      "layerName": "P5 - SFX TAP",
+      "speaker": "sfx",
+      "text": "TAP",
+      "bbox": {
+        "x": 0.348,
+        "y": 0.6062,
+        "w": 0.0919,
+        "h": 0.0464
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p16_sfx_02",
+      "panelIndex": 4,
+      "panelName": "Panel 6 - Wing",
+      "layerName": "P6 - SFX TAC",
+      "speaker": "sfx",
+      "text": "TAC",
+      "bbox": {
+        "x": 0.5589,
+        "y": 0.75,
+        "w": 0.0739,
+        "h": 0.0384
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p16_sfx_03",
+      "panelIndex": 6,
+      "panelName": "Panel 8 - Wing",
+      "layerName": "P8 - SFX KWA",
+      "speaker": "sfx",
+      "text": "KWA",
+      "bbox": {
+        "x": 0.2344,
+        "y": 0.7596,
+        "w": 0.1153,
+        "h": 0.0525
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    }
+  ],
+  "page_17": [
+    {
+      "id": "p17_sfx_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - SFX BIM",
+      "speaker": "sfx",
+      "text": "BIM!!",
+      "bbox": {
+        "x": 0.7578,
+        "y": 0.2937,
+        "w": 0.1508,
+        "h": 0.0581
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p17_01",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Wing",
+      "layerName": "P5 - The body is shattered",
+      "speaker": "wing",
+      "text": "The body is shattered to pieces.",
+      "bbox": {
+        "x": 0.6605,
+        "y": 0.8125,
+        "w": 0.1809,
+        "h": 0.0657
+      },
+      "pauseAfterMs": 450,
+      "skip": false,
+      "dub_text": "[grave] The body is shattered to pieces."
+    }
+  ],
+  "page_18": [
+    {
+      "id": "p18_sfx_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Card",
+      "layerName": "P1 - SFX TCHAC 1",
+      "speaker": "sfx",
+      "text": "TCHAC",
+      "bbox": {
+        "x": 0.2116,
+        "y": 0.1935,
+        "w": 0.1099,
+        "h": 0.0372
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p18_sfx_02",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Hisoka",
+      "layerName": "P3 - SFX TCHAC 2",
+      "speaker": "sfx",
+      "text": "TCHAC",
+      "bbox": {
+        "x": 0.75,
+        "y": 0.5593,
+        "w": 0.0805,
+        "h": 0.03
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p18_01",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Hisoka",
+      "layerName": "P3 - Too soon",
+      "speaker": "hisoka",
+      "text": "Too soon...",
+      "bbox": {
+        "x": 0.1545,
+        "y": 0.7857,
+        "w": 0.1063,
+        "h": 0.0481
+      },
+      "pauseAfterMs": 450,
+      "skip": false,
+      "dub_text": "[sinister] Too soon..."
+    }
+  ],
+  "page_19": [
+    {
+      "id": "p19_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - This is Nen",
+      "speaker": "wing",
+      "text": "This is \"Nen\".",
+      "bbox": {
+        "x": 0.7765,
+        "y": 0.121,
+        "w": 0.1159,
+        "h": 0.0468
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p19_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - A secret power",
+      "speaker": "wing",
+      "text": "A secret power hidden within everyone.",
+      "bbox": {
+        "x": 0.2482,
+        "y": 0.0613,
+        "w": 0.2013,
+        "h": 0.0817
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p19_03",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Old master",
+      "layerName": "P2 - In truth not many people",
+      "speaker": "wing",
+      "text": "In truth, there aren't many people who can use and master Nen, or even control it a little.",
+      "bbox": {
+        "x": 0.7098,
+        "y": 0.5561,
+        "w": 0.2283,
+        "h": 0.0949
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p19_04",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Old master",
+      "layerName": "P2 - Those who manage it",
+      "speaker": "wing",
+      "text": "That's why those who manage it are seen as different, and are called \"genius\", \"grand master\", \"superman\", \"pure spirit\" or \"gifted\".",
+      "bbox": {
+        "x": 0.0998,
+        "y": 0.5313,
+        "w": 0.2391,
+        "h": 0.129
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p19_05",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Wing",
+      "layerName": "P3 - To awaken this power",
+      "speaker": "wing",
+      "text": "To awaken this power that lies dormant...",
+      "bbox": {
+        "x": 0.7747,
+        "y": 0.8173,
+        "w": 0.1688,
+        "h": 0.0817
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p19_06",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Wing",
+      "layerName": "P3 - There are two ways",
+      "speaker": "wing",
+      "text": "There are two ways...",
+      "bbox": {
+        "x": 0.095,
+        "y": 0.8141,
+        "w": 0.1262,
+        "h": 0.0637
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    }
+  ],
+  "page_20": [
+    {
+      "id": "p20_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Heavens Arena",
+      "layerName": "P1 - Taking it slow",
+      "speaker": "wing",
+      "text": "Taking it slow, without rushing...",
+      "bbox": {
+        "x": 0.839,
+        "y": 0.0665,
+        "w": 0.1024,
+        "h": 0.0561
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p20_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Heavens Arena",
+      "layerName": "P1 - Or by provoking it",
+      "speaker": "wing",
+      "text": "Or by provoking it...",
+      "bbox": {
+        "x": 0.7665,
+        "y": 0.7067,
+        "w": 0.1009,
+        "h": 0.0721
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    }
+  ],
+  "page_21": [
+    {
+      "id": "p21_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - With Zushi",
+      "speaker": "wing",
+      "text": "With Zushi, we're taking it slow.",
+      "bbox": {
+        "x": 0.7891,
+        "y": 0.0569,
+        "w": 0.1604,
+        "h": 0.0549
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p21_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - He learns fast",
+      "speaker": "wing",
+      "text": "He learns fast and works hard. That's why he learned \"Ten\" quickly.",
+      "bbox": {
+        "x": 0.5289,
+        "y": 0.0685,
+        "w": 0.1784,
+        "h": 0.0773
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p21_03",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - It took him 6 months",
+      "speaker": "wing",
+      "text": "It took him 6 months.",
+      "bbox": {
+        "x": 0.5409,
+        "y": 0.2332,
+        "w": 0.143,
+        "h": 0.0396
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p21_04",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Clock",
+      "layerName": "P2 - No that won't work",
+      "speaker": "killua",
+      "text": "No, that won't work!",
+      "bbox": {
+        "x": 0.372,
+        "y": 0.0513,
+        "w": 0.1099,
+        "h": 0.0561
+      },
+      "pauseAfterMs": 200,
+      "skip": false,
+      "dub_text": "[urgent] No, that won't work!"
+    },
+    {
+      "id": "p21_05",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Clock",
+      "layerName": "P2 - We only have until midnight",
+      "speaker": "killua",
+      "text": "We only have until midnight!!",
+      "bbox": {
+        "x": 0.0908,
+        "y": 0.0737,
+        "w": 0.1472,
+        "h": 0.0585
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[shouting] We only have until midnight!!"
+    },
+    {
+      "id": "p21_06",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Killua",
+      "layerName": "P3 - I want to break through",
+      "speaker": "killua",
+      "text": "I want to break through the wall Hisoka made with his Nen.",
+      "bbox": {
+        "x": 0.3612,
+        "y": 0.2668,
+        "w": 0.1352,
+        "h": 0.0625
+      },
+      "pauseAfterMs": 300,
+      "skip": false,
+      "dub_text": "[determined] I want to break through the wall Hisoka made with his Nen."
+    },
+    {
+      "id": "p21_07",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Gon and Killua",
+      "layerName": "P4 - Then we can only provoke it",
+      "speaker": "wing",
+      "text": "Then all we can do is provoke it.",
+      "bbox": {
+        "x": 0.7747,
+        "y": 0.4519,
+        "w": 0.1658,
+        "h": 0.0585
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p21_08",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Gon and Killua",
+      "layerName": "P4 - How long will it take",
+      "speaker": "killua",
+      "text": "And how long will it take?",
+      "bbox": {
+        "x": 0.4315,
+        "y": 0.4147,
+        "w": 0.1268,
+        "h": 0.0541
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "[impatient] And how long will it take?"
+    },
+    {
+      "id": "p21_09",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Gon and Killua",
+      "layerName": "P4 - That depends on you",
+      "speaker": "wing",
+      "text": "That depends on you.",
+      "bbox": {
+        "x": 0.1905,
+        "y": 0.504,
+        "w": 0.1274,
+        "h": 0.0637
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p21_10",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Hand",
+      "layerName": "P5 - Can you master it",
+      "speaker": "wing",
+      "text": "Can you master the technique that keeps your aura inside your body?",
+      "bbox": {
+        "x": 0.7855,
+        "y": 0.6146,
+        "w": 0.1724,
+        "h": 0.0901
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p21_sfx_01",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Hand",
+      "layerName": "P5 - SFX SSS",
+      "speaker": "sfx",
+      "text": "SSS...",
+      "bbox": {
+        "x": 0.9087,
+        "y": 0.7164,
+        "w": 0.0474,
+        "h": 0.1001
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p21_11",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Hand",
+      "layerName": "P5 - Because that's all",
+      "speaker": "wing",
+      "text": "Because that's all there is to it.",
+      "bbox": {
+        "x": 0.6749,
+        "y": 0.8237,
+        "w": 0.1418,
+        "h": 0.0773
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p21_12",
+      "panelIndex": 6,
+      "panelName": "Panel 7 - Wing",
+      "layerName": "P7 - Now I'm going to send",
+      "speaker": "wing",
+      "text": "Now, I'm going to send my aura to you.",
+      "bbox": {
+        "x": 0.4333,
+        "y": 0.6234,
+        "w": 0.1262,
+        "h": 0.0905
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[serious] Now, I'm going to send my aura to you."
+    },
+    {
+      "id": "p21_13",
+      "panelIndex": 6,
+      "panelName": "Panel 7 - Wing",
+      "layerName": "P7 - It's called Hatsu",
+      "speaker": "wing",
+      "text": "It's called \"Hatsu\", and it's like what I already showed you.",
+      "bbox": {
+        "x": 0.0793,
+        "y": 0.629,
+        "w": 0.1586,
+        "h": 0.0793
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    }
+  ],
+  "page_22": [
+    {
+      "id": "p22_sfx_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - Dots",
+      "speaker": "sfx",
+      "text": "...",
+      "bbox": {
+        "x": 0.6731,
+        "y": 0.3145,
+        "w": 0.042,
+        "h": 0.0188
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p22_01",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Wing",
+      "layerName": "P2 - Of course don't worry",
+      "speaker": "wing",
+      "text": "Of course, don't worry. I have no intention of destroying your bodies.",
+      "bbox": {
+        "x": 0.4471,
+        "y": 0.0753,
+        "w": 0.1748,
+        "h": 0.0753
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p22_02",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Wing",
+      "layerName": "P2 - It's a rough technique",
+      "speaker": "wing",
+      "text": "It's a somewhat rough technique...",
+      "bbox": {
+        "x": 0.1767,
+        "y": 0.0625,
+        "w": 0.1526,
+        "h": 0.0717
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p22_03",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Wing",
+      "layerName": "P2 - But its goal",
+      "speaker": "wing",
+      "text": "But its goal is to surprise your Nen and force it to awaken.",
+      "bbox": {
+        "x": 0.0866,
+        "y": 0.1839,
+        "w": 0.1796,
+        "h": 0.0865
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p22_04",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Sleeping body",
+      "layerName": "P3 - I'm going to send waves",
+      "speaker": "narrator",
+      "text": "I'm going to send waves into your sleeping bodies and make \"Ten\" easier to reach.",
+      "bbox": {
+        "x": 0.4387,
+        "y": 0.3666,
+        "w": 0.1815,
+        "h": 0.0733
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p22_05",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Sleeping body",
+      "layerName": "P3 - Your bodies are asleep",
+      "speaker": "wing",
+      "text": "Your bodies are asleep because the \"shoukos\", the openings in your bodies, are closed. That's why your aura doesn't develop well.",
+      "bbox": {
+        "x": 0.0872,
+        "y": 0.3514,
+        "w": 0.2229,
+        "h": 0.123
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p22_06",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Wing",
+      "layerName": "P4 - Thanks to the aura",
+      "speaker": "wing",
+      "text": "Thanks to the aura I'll send into your bodies all at once...",
+      "bbox": {
+        "x": 0.7578,
+        "y": 0.5769,
+        "w": 0.1881,
+        "h": 0.0905
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p22_07",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Wing",
+      "layerName": "P4 - We'll force the Shoukos",
+      "speaker": "wing",
+      "text": "We'll force the \"shoukos\" to open.",
+      "bbox": {
+        "x": 0.0848,
+        "y": 0.5898,
+        "w": 0.1688,
+        "h": 0.0541
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p22_08",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Gon and Killua",
+      "layerName": "P5 - Normally we learn",
+      "speaker": "gon",
+      "text": "Normally, we learn to feel our own aura through prayer and meditation.",
+      "bbox": {
+        "x": 0.7602,
+        "y": 0.7656,
+        "w": 0.1538,
+        "h": 0.0881
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p22_09",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Gon and Killua",
+      "layerName": "P5 - Once you sense",
+      "speaker": "wing",
+      "text": "Once you sense that your aura surrounds your whole body, you can open them little by little. That's why it takes time.",
+      "bbox": {
+        "x": 0.5703,
+        "y": 0.8422,
+        "w": 0.2103,
+        "h": 0.135
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p22_10",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Gon and Killua",
+      "layerName": "P5 - Even Zushi",
+      "speaker": "wing",
+      "text": "Even Zushi, who is talented, needed 3 months to manage it.",
+      "bbox": {
+        "x": 0.0613,
+        "y": 0.7933,
+        "w": 0.2217,
+        "h": 0.0745
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    }
+  ],
+  "page_23": [
+    {
+      "id": "p23_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Hisoka",
+      "layerName": "P1 - I can imagine",
+      "speaker": "hisoka",
+      "text": "I can imagine what brought you to Heavens Arena.",
+      "bbox": {
+        "x": 0.7566,
+        "y": 0.0962,
+        "w": 0.1616,
+        "h": 0.0769
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[amused] I can imagine what brought you to Heavens Arena."
+    },
+    {
+      "id": "p23_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Hisoka",
+      "layerName": "P1 - Your plan was",
+      "speaker": "hisoka",
+      "text": "Your plan was to face me after training here, wasn't it?",
+      "bbox": {
+        "x": 0.4802,
+        "y": 0.1106,
+        "w": 0.167,
+        "h": 0.0637
+      },
+      "pauseAfterMs": 280,
+      "skip": false,
+      "dub_text": "[teasing] Your plan was to face me after training here, wasn't it?"
+    },
+    {
+      "id": "p23_03",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Gon",
+      "layerName": "P2 - The only thing I didn't expect",
+      "speaker": "hisoka",
+      "text": "The only thing I didn't expect was to find you here.",
+      "bbox": {
+        "x": 0.3293,
+        "y": 0.0765,
+        "w": 0.131,
+        "h": 0.0641
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "[playful] The only thing I didn't expect was to find you here."
+    },
+    {
+      "id": "p23_04",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Gon",
+      "layerName": "P2 - It makes it easier",
+      "speaker": "hisoka",
+      "text": "It makes it easier for me to win sometimes.",
+      "bbox": {
+        "x": 0.2104,
+        "y": 0.0898,
+        "w": 0.122,
+        "h": 0.0733
+      },
+      "pauseAfterMs": 200,
+      "skip": false,
+      "dub_text": "It makes it easier for me to win sometimes."
+    },
+    {
+      "id": "p23_05",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Gon",
+      "layerName": "P2 - He he he",
+      "speaker": "hisoka",
+      "text": "He he he",
+      "bbox": {
+        "x": 0.0938,
+        "y": 0.101,
+        "w": 0.039,
+        "h": 0.0456
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[chuckles] He he he."
+    },
+    {
+      "id": "p23_06",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Hisoka",
+      "layerName": "P3 - You became quite confident",
+      "speaker": "hisoka",
+      "text": "You became quite confident after gaining Nen.",
+      "bbox": {
+        "x": 0.3101,
+        "y": 0.2861,
+        "w": 0.1472,
+        "h": 0.0525
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[smug] You became quite confident after gaining Nen."
+    },
+    {
+      "id": "p23_07",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Hisoka",
+      "layerName": "P4 - Nen runs deep",
+      "speaker": "hisoka",
+      "text": "Nen runs deep.",
+      "bbox": {
+        "x": 0.7705,
+        "y": 0.4407,
+        "w": 0.1346,
+        "h": 0.0436
+      },
+      "pauseAfterMs": 280,
+      "skip": false,
+      "dub_text": "[serious] Nen runs deep."
+    },
+    {
+      "id": "p23_sfx_01",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Hisoka",
+      "layerName": "P4 - SFX SHU",
+      "speaker": "sfx",
+      "text": "SHU",
+      "bbox": {
+        "x": 0.9255,
+        "y": 0.6539,
+        "w": 0.0444,
+        "h": 0.0236
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p23_sfx_02",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Nen spade",
+      "layerName": "P5 - SFX SHLAT",
+      "speaker": "sfx",
+      "text": "SHLAT",
+      "bbox": {
+        "x": 0.4766,
+        "y": 0.462,
+        "w": 0.0985,
+        "h": 0.038
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p23_sfx_03",
+      "panelIndex": 5,
+      "panelName": "Panel 6 - Nen skull",
+      "layerName": "P6 - SFX ZUZUZUZU",
+      "speaker": "sfx",
+      "text": "ZUZUZUZU",
+      "bbox": {
+        "x": 0.4063,
+        "y": 0.603,
+        "w": 0.1568,
+        "h": 0.0416
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p23_sfx_04",
+      "panelIndex": 5,
+      "panelName": "Panel 6 - Nen skull",
+      "layerName": "P6 - SFX ZUUUUN",
+      "speaker": "sfx",
+      "text": "ZUUUUN",
+      "bbox": {
+        "x": 0.3936,
+        "y": 0.7075,
+        "w": 0.1268,
+        "h": 0.0352
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p23_08",
+      "panelIndex": 7,
+      "panelName": "Panel 8 - Hisoka",
+      "layerName": "P8 - In fact as you are now",
+      "speaker": "hisoka",
+      "text": "In fact, as you are now...",
+      "bbox": {
+        "x": 0.4928,
+        "y": 0.7676,
+        "w": 0.1184,
+        "h": 0.0485
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[cold] In fact, as you are now..."
+    },
+    {
+      "id": "p23_09",
+      "panelIndex": 7,
+      "panelName": "Panel 8 - Hisoka",
+      "layerName": "P8 - I don't want to fight you",
+      "speaker": "hisoka",
+      "text": "I don't want to fight you.",
+      "bbox": {
+        "x": 0.2957,
+        "y": 0.8482,
+        "w": 0.1093,
+        "h": 0.0713
+      },
+      "pauseAfterMs": 320,
+      "skip": false,
+      "dub_text": "[dismissive] I don't want to fight you."
+    },
+    {
+      "id": "p23_sfx_05",
+      "panelIndex": 7,
+      "panelName": "Panel 8 - Hisoka",
+      "layerName": "P8 - SFX ZING",
+      "speaker": "sfx",
+      "text": "ZING ZING",
+      "bbox": {
+        "x": 0.2951,
+        "y": 0.7732,
+        "w": 0.045,
+        "h": 0.0308
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p23_sfx_06",
+      "panelIndex": 7,
+      "panelName": "Panel 8 - Hisoka",
+      "layerName": "P8 - SFX VUUU",
+      "speaker": "sfx",
+      "text": "VUU",
+      "bbox": {
+        "x": 0.5799,
+        "y": 0.8438,
+        "w": 0.0288,
+        "h": 0.032
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p23_10",
+      "panelIndex": 8,
+      "panelName": "Panel 9 - Hand",
+      "layerName": "P9 - But",
+      "speaker": "hisoka",
+      "text": "But...",
+      "bbox": {
+        "x": 0.2074,
+        "y": 0.764,
+        "w": 0.0739,
+        "h": 0.0264
+      },
+      "pauseAfterMs": 360,
+      "skip": false,
+      "dub_text": "[sly] But..."
+    }
+  ],
+  "page_24": [
+    {
+      "id": "p24_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Gon and Killua",
+      "layerName": "P1 - But you two",
+      "speaker": "wing",
+      "text": "But you two... You'd only need one week...",
+      "bbox": {
+        "x": 0.7951,
+        "y": 0.1218,
+        "w": 0.1568,
+        "h": 0.0773
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p24_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Gon and Killua",
+      "layerName": "P1 - Maybe less",
+      "speaker": "wing",
+      "text": "Maybe less...",
+      "bbox": {
+        "x": 0.4309,
+        "y": 0.1286,
+        "w": 0.1087,
+        "h": 0.0481
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p24_03",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Wing",
+      "layerName": "P2 - That's all we have to regret",
+      "speaker": "wing",
+      "text": "That's all we have to regret.",
+      "bbox": {
+        "x": 0.7915,
+        "y": 0.3918,
+        "w": 0.1316,
+        "h": 0.0521
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p24_04",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Wing",
+      "layerName": "P2 - In our situation",
+      "speaker": "wing",
+      "text": "In our situation, we have to settle for this less than ideal way.",
+      "bbox": {
+        "x": 0.5144,
+        "y": 0.3866,
+        "w": 0.1442,
+        "h": 0.0813
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p24_sfx_01",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Gon and Killua",
+      "layerName": "P3 - Dots",
+      "speaker": "sfx",
+      "text": "...",
+      "bbox": {
+        "x": 0.4375,
+        "y": 0.393,
+        "w": 0.0378,
+        "h": 0.0184
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p24_05",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Gon and Killua",
+      "layerName": "P3 - I don't really get it",
+      "speaker": "gon",
+      "text": "I don't really get it...",
+      "bbox": {
+        "x": 0.2482,
+        "y": 0.3782,
+        "w": 0.0997,
+        "h": 0.0561
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[puzzled] I don't really get it..."
+    },
+    {
+      "id": "p24_06",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Gon and Killua",
+      "layerName": "P3 - To me waking it up fast",
+      "speaker": "gon",
+      "text": "To me, waking it up fast seems better...",
+      "bbox": {
+        "x": 0.0775,
+        "y": 0.3862,
+        "w": 0.1286,
+        "h": 0.0845
+      },
+      "pauseAfterMs": 220,
+      "skip": false,
+      "dub_text": "[earnest] To me, waking it up fast seems better..."
+    },
+    {
+      "id": "p24_07",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Wing",
+      "layerName": "P4 - It's a secret technique",
+      "speaker": "wing",
+      "text": "It's a secret technique called \"gehou\", and it goes against the rules.",
+      "bbox": {
+        "x": 0.7326,
+        "y": 0.5809,
+        "w": 0.1947,
+        "h": 0.0769
+      },
+      "pauseAfterMs": 280,
+      "skip": false,
+      "dub_text": "It's a secret technique called \"gehou\", and it goes against the rules."
+    },
+    {
+      "id": "p24_08",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Wing",
+      "layerName": "P4 - If someone who isn't mature",
+      "speaker": "wing",
+      "text": "If someone who isn't mature enough, or who has bad intentions, used this technique, they would die.",
+      "bbox": {
+        "x": 0.1755,
+        "y": 0.5785,
+        "w": 0.2379,
+        "h": 0.0949
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p24_09",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Gon",
+      "layerName": "P5 - But Wing you don't",
+      "speaker": "gon",
+      "text": "But, Wing, you don't have bad intentions, and you're mature enough...",
+      "bbox": {
+        "x": 0.8005,
+        "y": 0.7564,
+        "w": 0.1574,
+        "h": 0.0717
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[sincere] But, Wing, you don't have bad intentions, and you're mature enough..."
+    },
+    {
+      "id": "p24_10",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Gon",
+      "layerName": "P5 - Right",
+      "speaker": "gon",
+      "text": "Right?",
+      "bbox": {
+        "x": 0.8287,
+        "y": 0.9159,
+        "w": 0.0937,
+        "h": 0.0252
+      },
+      "pauseAfterMs": 220,
+      "skip": false,
+      "dub_text": "[warm] Right?"
+    },
+    {
+      "id": "p24_11",
+      "panelIndex": 6,
+      "panelName": "Panel 7 - Killua",
+      "layerName": "P7 - I have a question",
+      "speaker": "killua",
+      "text": "I have a question.",
+      "bbox": {
+        "x": 0.2332,
+        "y": 0.7564,
+        "w": 0.134,
+        "h": 0.0428
+      },
+      "pauseAfterMs": 320,
+      "skip": false,
+      "dub_text": "[serious] I have a question."
+    },
+    {
+      "id": "p24_12",
+      "panelIndex": 6,
+      "panelName": "Panel 7 - Killua",
+      "layerName": "P7 - Why did you decide",
+      "speaker": "killua",
+      "text": "Why did you decide to teach us the real technique?",
+      "bbox": {
+        "x": 0.0799,
+        "y": 0.7737,
+        "w": 0.1424,
+        "h": 0.0773
+      },
+      "pauseAfterMs": 220,
+      "skip": false,
+      "dub_text": "[suspicious] Why did you decide to teach us the real technique?"
+    }
+  ],
+  "page_25": [
+    {
+      "id": "p25_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - I thought you were close",
+      "speaker": "wing",
+      "text": "I thought you were really close.",
+      "bbox": {
+        "x": 0.8414,
+        "y": 0.087,
+        "w": 0.1244,
+        "h": 0.0657
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p25_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - If you reach the 200th floor",
+      "speaker": "wing",
+      "text": "If you reach the 200th floor knowing nothing, you could run into a lot of problems.",
+      "bbox": {
+        "x": 0.5481,
+        "y": 0.0605,
+        "w": 0.1622,
+        "h": 0.0849
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p25_03",
+      "panelIndex": 1,
+      "panelName": "Panel 3 - Wing",
+      "layerName": "P2 - Everyone on the 200th floor",
+      "speaker": "wing",
+      "text": "Everyone on the 200th floor uses Nen.",
+      "bbox": {
+        "x": 0.387,
+        "y": 0.0817,
+        "w": 0.1394,
+        "h": 0.0609
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p25_sfx_01",
+      "panelIndex": 1,
+      "panelName": "Panel 3 - Wing",
+      "layerName": "P2 - SFX exclamation",
+      "speaker": "sfx",
+      "text": "!",
+      "bbox": {
+        "x": 0.1569,
+        "y": 0.0853,
+        "w": 0.0546,
+        "h": 0.0448
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p25_04",
+      "panelIndex": 1,
+      "panelName": "Panel 3 - Wing",
+      "layerName": "P3 - And when newcomers arrive",
+      "speaker": "wing",
+      "text": "And when newcomers who don't know Nen arrive, they get \"baptized\".",
+      "bbox": {
+        "x": 0.7446,
+        "y": 0.3205,
+        "w": 0.1911,
+        "h": 0.0809
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p25_05",
+      "panelIndex": 1,
+      "panelName": "Panel 3 - Wing",
+      "layerName": "P3 - They're attacked with Nen",
+      "speaker": "wing",
+      "text": "They're attacked with Nen!",
+      "bbox": {
+        "x": 0.134,
+        "y": 0.3173,
+        "w": 0.155,
+        "h": 0.0657
+      },
+      "pauseAfterMs": 280,
+      "skip": false,
+      "dub_text": "[grave] They're attacked with Nen!"
+    },
+    {
+      "id": "p25_06",
+      "panelIndex": 2,
+      "panelName": "Panel 4 - Shattered wall",
+      "layerName": "P4 - Much more violently",
+      "speaker": "wing",
+      "text": "Much more violently than what I'll do to you.",
+      "bbox": {
+        "x": 0.7999,
+        "y": 0.5317,
+        "w": 0.17,
+        "h": 0.0657
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p25_07",
+      "panelIndex": 2,
+      "panelName": "Panel 4 - Shattered wall",
+      "layerName": "P4 - Who cares if they die",
+      "speaker": "wing",
+      "text": "\"Who cares if they die\" is what they think at that moment.",
+      "bbox": {
+        "x": 0.5439,
+        "y": 0.5144,
+        "w": 0.1508,
+        "h": 0.0769
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p25_08",
+      "panelIndex": 4,
+      "panelName": "Panel 7 - Hand",
+      "layerName": "P5 - Those who survive",
+      "speaker": "wing",
+      "text": "Those who survive can stay.",
+      "bbox": {
+        "x": 0.366,
+        "y": 0.516,
+        "w": 0.1568,
+        "h": 0.0605
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p25_09",
+      "panelIndex": 4,
+      "panelName": "Panel 7 - Hand",
+      "layerName": "P5 - They're the chosen ones",
+      "speaker": "wing",
+      "text": "They're the chosen ones.",
+      "bbox": {
+        "x": 0.0992,
+        "y": 0.5661,
+        "w": 0.1298,
+        "h": 0.0497
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p25_10",
+      "panelIndex": 3,
+      "panelName": "Panel 6 - Wing",
+      "layerName": "P6 - But the price is high",
+      "speaker": "wing",
+      "text": "But the price is high.",
+      "bbox": {
+        "x": 0.8408,
+        "y": 0.73,
+        "w": 0.1232,
+        "h": 0.0637
+      },
+      "pauseAfterMs": 280,
+      "skip": false,
+      "dub_text": "[somber] But the price is high."
+    },
+    {
+      "id": "p25_11",
+      "panelIndex": 3,
+      "panelName": "Panel 6 - Wing",
+      "layerName": "P6 - You'll understand",
+      "speaker": "wing",
+      "text": "You'll understand when you see them.",
+      "bbox": {
+        "x": 0.488,
+        "y": 0.7232,
+        "w": 0.1586,
+        "h": 0.0745
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p25_12",
+      "panelIndex": 3,
+      "panelName": "Panel 6 - Wing",
+      "layerName": "P6 - But I want you to find out",
+      "speaker": "wing",
+      "text": "But I want you to find out before that.",
+      "bbox": {
+        "x": 0.4087,
+        "y": 0.8293,
+        "w": 0.1736,
+        "h": 0.0817
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p25_sfx_02",
+      "panelIndex": 4,
+      "panelName": "Panel 7 - Hand",
+      "layerName": "P7 - SFX SUU",
+      "speaker": "sfx",
+      "text": "SUU",
+      "bbox": {
+        "x": 0.2566,
+        "y": 0.7116,
+        "w": 0.0829,
+        "h": 0.0376
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    }
+  ],
+  "page_26": [
+    {
+      "id": "p26_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - Everything I said",
+      "speaker": "wing",
+      "text": "Everything I said may have scared you a little, but...",
+      "bbox": {
+        "x": 0.7212,
+        "y": 0.1519,
+        "w": 0.155,
+        "h": 0.0829
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p26_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - With you two",
+      "speaker": "wing",
+      "text": "With you two, I know this method will work.",
+      "bbox": {
+        "x": 0.464,
+        "y": 0.1711,
+        "w": 0.1496,
+        "h": 0.0609
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p26_03",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - It's your gift",
+      "speaker": "wing",
+      "text": "It's your gift!",
+      "bbox": {
+        "x": 0.4706,
+        "y": 0.6559,
+        "w": 0.137,
+        "h": 0.0456
+      },
+      "pauseAfterMs": 220,
+      "skip": false,
+      "dub_text": "[warm] It's your gift!"
+    },
+    {
+      "id": "p26_04",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - Your talent",
+      "speaker": "wing",
+      "text": "Your talent!",
+      "bbox": {
+        "x": 0.494,
+        "y": 0.8169,
+        "w": 0.1117,
+        "h": 0.0456
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[impressed] Your talent!"
+    },
+    {
+      "id": "p26_sfx_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - SFX ZU 1",
+      "speaker": "sfx",
+      "text": "ZU",
+      "bbox": {
+        "x": 0.5944,
+        "y": 0.226,
+        "w": 0.0799,
+        "h": 0.0432
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p26_sfx_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - SFX ZU 2",
+      "speaker": "sfx",
+      "text": "ZU",
+      "bbox": {
+        "x": 0.5084,
+        "y": 0.3474,
+        "w": 0.0799,
+        "h": 0.0432
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p26_sfx_03",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - SFX ZU 3",
+      "speaker": "sfx",
+      "text": "ZU",
+      "bbox": {
+        "x": 0.7969,
+        "y": 0.4487,
+        "w": 0.0799,
+        "h": 0.0432
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p26_sfx_04",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - SFX ZU 4",
+      "speaker": "sfx",
+      "text": "ZU",
+      "bbox": {
+        "x": 0.7993,
+        "y": 0.4996,
+        "w": 0.0799,
+        "h": 0.0432
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p26_sfx_05",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - SFX ZU 5",
+      "speaker": "sfx",
+      "text": "ZU",
+      "bbox": {
+        "x": 0.7717,
+        "y": 0.7051,
+        "w": 0.0799,
+        "h": 0.0432
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p26_05",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Killua",
+      "layerName": "P2 - Your Ren",
+      "speaker": "wing",
+      "text": "Your Ren...",
+      "bbox": {
+        "x": 0.3299,
+        "y": 0.1807,
+        "w": 0.0859,
+        "h": 0.0456
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p26_06",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Killua",
+      "layerName": "P3 - We'll be back at midnight",
+      "speaker": "hisoka",
+      "text": "We'll be back at midnight...",
+      "bbox": {
+        "x": 0.3708,
+        "y": 0.4848,
+        "w": 0.0715,
+        "h": 0.0332
+      },
+      "pauseAfterMs": 220,
+      "skip": false,
+      "dub_text": "[teasing] We'll be back at midnight..."
+    },
+    {
+      "id": "p26_07",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Killua",
+      "layerName": "P3 - Here",
+      "speaker": "hisoka",
+      "text": "Here?",
+      "bbox": {
+        "x": 0.2885,
+        "y": 0.4888,
+        "w": 0.0498,
+        "h": 0.0204
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "[amused] Here?"
+    },
+    {
+      "id": "p26_08",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Gon",
+      "layerName": "P4 - Was splendid",
+      "speaker": "wing",
+      "text": "Was splendid.",
+      "bbox": {
+        "x": 0.3107,
+        "y": 0.7632,
+        "w": 0.1208,
+        "h": 0.04
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p26_09",
+      "panelIndex": 5,
+      "panelName": "Panel 6 - Wing",
+      "layerName": "P6 - Put on a T-shirt",
+      "speaker": "wing",
+      "text": "Put on a t-shirt and come back here.",
+      "bbox": {
+        "x": 0.1701,
+        "y": 0.5429,
+        "w": 0.125,
+        "h": 0.0609
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p26_10",
+      "panelIndex": 5,
+      "panelName": "Panel 6 - Wing",
+      "layerName": "P6 - Then show me your backs",
+      "speaker": "wing",
+      "text": "Then show me your backs.",
+      "bbox": {
+        "x": 0.1443,
+        "y": 0.8498,
+        "w": 0.1262,
+        "h": 0.0745
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    }
+  ],
+  "page_27": [
+    {
+      "id": "p27_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Gon and Killua",
+      "layerName": "P1 - We'll be back at midnight",
+      "speaker": "hisoka",
+      "text": "We'll be back at midnight...",
+      "bbox": {
+        "x": 0.7428,
+        "y": 0.1074,
+        "w": 0.152,
+        "h": 0.0372
+      },
+      "pauseAfterMs": 220,
+      "skip": false,
+      "dub_text": "[sly] We'll be back at midnight..."
+    },
+    {
+      "id": "p27_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Gon and Killua",
+      "layerName": "P1 - Here",
+      "speaker": "hisoka",
+      "text": "Here?",
+      "bbox": {
+        "x": 0.494,
+        "y": 0.1018,
+        "w": 0.0961,
+        "h": 0.0276
+      },
+      "pauseAfterMs": 220,
+      "skip": false,
+      "dub_text": "[playful] Here?"
+    },
+    {
+      "id": "p27_03",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Gon and Killua",
+      "layerName": "P1 - It's all up to you",
+      "speaker": "hisoka",
+      "text": "It's all up to you.",
+      "bbox": {
+        "x": 0.7067,
+        "y": 0.5757,
+        "w": 0.1544,
+        "h": 0.046
+      },
+      "pauseAfterMs": 380,
+      "skip": false,
+      "dub_text": "[amused] It's all up to you."
+    }
+  ],
+  "page_28": [
+    {
+      "id": "p28_01",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Gon",
+      "layerName": "P2 - He isn't touching us",
+      "speaker": "gon",
+      "text": "He isn't touching us, but it feels like he's pushing us hard.",
+      "bbox": {
+        "x": 0.5691,
+        "y": 0.3866,
+        "w": 0.143,
+        "h": 0.0881
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "[amazed] He isn't touching us, but it feels like he's pushing us hard."
+    },
+    {
+      "id": "p28_02",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Gon",
+      "layerName": "P2 - It's hot",
+      "speaker": "gon",
+      "text": "It's hot!!",
+      "bbox": {
+        "x": 0.8864,
+        "y": 0.4519,
+        "w": 0.0805,
+        "h": 0.0456
+      },
+      "pauseAfterMs": 280,
+      "skip": false,
+      "dub_text": "[excited] It's hot!!"
+    },
+    {
+      "id": "p28_03",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Killua",
+      "layerName": "P3 - This feeling",
+      "speaker": "killua",
+      "text": "This feeling... It's as if something soft and invisible were sliding over my skin and staying there.",
+      "bbox": {
+        "x": 0.4027,
+        "y": 0.3826,
+        "w": 0.1424,
+        "h": 0.1025
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[focused] This feeling... It's as if something soft and invisible were sliding over my skin and staying there."
+    },
+    {
+      "id": "p28_04",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Killua",
+      "layerName": "P3 - If that touch were",
+      "speaker": "killua",
+      "text": "If that touch were a million times stronger, and turned into something unpleasant, it would feel like my brother's Nen...",
+      "bbox": {
+        "x": 0.1521,
+        "y": 0.3966,
+        "w": 0.1304,
+        "h": 0.1142
+      },
+      "pauseAfterMs": 320,
+      "skip": false,
+      "dub_text": "[tense] If that touch were a million times stronger, and turned into something unpleasant, it would feel like my brother's Nen..."
+    },
+    {
+      "id": "p28_05",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Hand",
+      "layerName": "P4 - Here I go",
+      "speaker": "wing",
+      "text": "Here I go.",
+      "bbox": {
+        "x": 0.8011,
+        "y": 0.6134,
+        "w": 0.0907,
+        "h": 0.0481
+      },
+      "pauseAfterMs": 420,
+      "skip": false,
+      "dub_text": "[focused] Here I go."
+    },
+    {
+      "id": "p28_sfx_01",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Wing",
+      "layerName": "P5 - SFX ZOOM",
+      "speaker": "sfx",
+      "text": "ZOOM",
+      "bbox": {
+        "x": 0.2206,
+        "y": 0.7196,
+        "w": 0.1496,
+        "h": 0.0493
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    }
+  ],
+  "page_29": [
+    {
+      "id": "p29_sfx_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Gon and Killua",
+      "layerName": "P1 - SFX DOM",
+      "speaker": "sfx",
+      "text": "DOM",
+      "bbox": {
+        "x": 0.5036,
+        "y": 0.0517,
+        "w": 0.2986,
+        "h": 0.1162
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    }
+  ],
+  "page_30": [
+    {
+      "id": "p30_sfx_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Gon and Killua",
+      "layerName": "P1 - SFX GOOOO",
+      "speaker": "sfx",
+      "text": "GOOOOOOO",
+      "bbox": {
+        "x": 0.1166,
+        "y": 0.0184,
+        "w": 0.3395,
+        "h": 0.0821
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p30_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Gon and Killua",
+      "layerName": "P1 - Ooh",
+      "speaker": "gon",
+      "text": "Ooh?!",
+      "bbox": {
+        "x": 0.1455,
+        "y": 0.1086,
+        "w": 0.1352,
+        "h": 0.0989
+      },
+      "pauseAfterMs": 200,
+      "skip": false,
+      "dub_text": "[gasps] Ooh?!"
+    },
+    {
+      "id": "p30_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Gon and Killua",
+      "layerName": "P1 - What is this",
+      "speaker": "killua",
+      "text": "What is this?!",
+      "bbox": {
+        "x": 0.5727,
+        "y": 0.7809,
+        "w": 0.1544,
+        "h": 0.0529
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "[shocked] What is this?!"
+    },
+    {
+      "id": "p30_03",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Gon and Killua",
+      "layerName": "P2 - Ah 1",
+      "speaker": "gon",
+      "text": "Ah!",
+      "bbox": {
+        "x": 0.8636,
+        "y": 0.1042,
+        "w": 0.0631,
+        "h": 0.0316
+      },
+      "pauseAfterMs": 180,
+      "skip": false,
+      "dub_text": "[awed] Ah!"
+    },
+    {
+      "id": "p30_04",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Gon and Killua",
+      "layerName": "P2 - Ah 2",
+      "speaker": "killua",
+      "text": "Ah...",
+      "bbox": {
+        "x": 0.8167,
+        "y": 0.5517,
+        "w": 0.0757,
+        "h": 0.0332
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[amazed] Ah..."
+    },
+    {
+      "id": "p30_05",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Wing",
+      "layerName": "P3 - This is life energy",
+      "speaker": "wing",
+      "text": "This is life energy.",
+      "bbox": {
+        "x": 0.1016,
+        "y": 0.5156,
+        "w": 0.1159,
+        "h": 0.0637
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "This is life energy."
+    },
+    {
+      "id": "p30_06",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Wing",
+      "layerName": "P3 - All your shoukos are open",
+      "speaker": "wing",
+      "text": "All your shoukos are open.",
+      "bbox": {
+        "x": 0.1551,
+        "y": 0.8349,
+        "w": 0.1418,
+        "h": 0.0637
+      },
+      "pauseAfterMs": 360,
+      "skip": false,
+      "dub_text": "All your shoukos are open."
+    }
+  ],
+  "page_31": [
+    {
+      "id": "p31_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Gon and Killua",
+      "layerName": "P1 - You can see it",
+      "speaker": "wing",
+      "text": "You can see it, can't you? That's because the shoukos of your eyes are open too.",
+      "bbox": {
+        "x": 0.7398,
+        "y": 0.1038,
+        "w": 0.179,
+        "h": 0.0929
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p31_02",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Gon",
+      "layerName": "P2 - It's steam",
+      "speaker": "gon",
+      "text": "It's steam! Yes!! Just like steam!!",
+      "bbox": {
+        "x": 0.7656,
+        "y": 0.3734,
+        "w": 0.1496,
+        "h": 0.0773
+      },
+      "pauseAfterMs": 220,
+      "skip": false,
+      "dub_text": "[excited] It's steam! Yes!! Just like steam!!"
+    },
+    {
+      "id": "p31_03",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Gon",
+      "layerName": "P2 - Exactly like a kettle",
+      "speaker": "gon",
+      "text": "It's exactly like steam coming out of a kettle!!",
+      "bbox": {
+        "x": 0.476,
+        "y": 0.3842,
+        "w": 0.152,
+        "h": 0.0685
+      },
+      "pauseAfterMs": 280,
+      "skip": false,
+      "dub_text": "[delighted] It's exactly like steam coming out of a kettle!!"
+    },
+    {
+      "id": "p31_04",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Killua",
+      "layerName": "P3 - It's covering my body",
+      "speaker": "killua",
+      "text": "It's covering my whole body!!",
+      "bbox": {
+        "x": 0.3119,
+        "y": 0.3746,
+        "w": 0.1508,
+        "h": 0.0817
+      },
+      "pauseAfterMs": 220,
+      "skip": false,
+      "dub_text": "[shocked] It's covering my whole body!!"
+    },
+    {
+      "id": "p31_05",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Killua",
+      "layerName": "P3 - It's pouring out",
+      "speaker": "killua",
+      "text": "It's pouring out everywhere!! Is this normal?",
+      "bbox": {
+        "x": 0.0631,
+        "y": 0.4151,
+        "w": 0.1394,
+        "h": 0.0733
+      },
+      "pauseAfterMs": 280,
+      "skip": false,
+      "dub_text": "[alarmed] It's pouring out everywhere!! Is this normal?"
+    },
+    {
+      "id": "p31_06",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Killua",
+      "layerName": "P4 - It's life energy",
+      "speaker": "wing",
+      "text": "It's life energy... So if you keep letting it escape, you'll feel tired.",
+      "bbox": {
+        "x": 0.7242,
+        "y": 0.5765,
+        "w": 0.1887,
+        "h": 0.0625
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p31_07",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Killua",
+      "layerName": "P4 - In the end",
+      "speaker": "wing",
+      "text": "In the end, you won't be able to stand.",
+      "bbox": {
+        "x": 0.4135,
+        "y": 0.5645,
+        "w": 0.1586,
+        "h": 0.0773
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p31_08",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Killua",
+      "layerName": "P4 - So it's bad",
+      "speaker": "killua",
+      "text": "So it's bad??",
+      "bbox": {
+        "x": 0.1088,
+        "y": 0.5866,
+        "w": 0.1045,
+        "h": 0.0456
+      },
+      "pauseAfterMs": 280,
+      "skip": false,
+      "dub_text": "[panicked] So it's bad??"
+    },
+    {
+      "id": "p31_09",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Wing",
+      "layerName": "P5 - Are you ready",
+      "speaker": "wing",
+      "text": "Are you ready? Use your mind, Nen, to try to contain your aura.",
+      "bbox": {
+        "x": 0.7158,
+        "y": 0.728,
+        "w": 0.1905,
+        "h": 0.0865
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p31_10",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Wing",
+      "layerName": "P5 - Close your eyes",
+      "speaker": "wing",
+      "text": "Close your eyes. Any pose is fine, as long as you can picture it easily.",
+      "bbox": {
+        "x": 0.4159,
+        "y": 0.726,
+        "w": 0.1881,
+        "h": 0.0793
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p31_sfx_01",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Wing",
+      "layerName": "P5 - SFX TADAN",
+      "speaker": "sfx",
+      "text": "TADAN",
+      "bbox": {
+        "x": 0.7795,
+        "y": 0.8121,
+        "w": 0.1358,
+        "h": 0.0485
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    }
+  ],
+  "page_32": [
+    {
+      "id": "p32_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - Now imagine your aura",
+      "speaker": "wing",
+      "text": "Now, imagine your aura turning into a liquid that flows through your whole body!",
+      "bbox": {
+        "x": 0.7308,
+        "y": 0.1334,
+        "w": 0.17,
+        "h": 0.1033
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p32_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - Eyes closed",
+      "speaker": "wing",
+      "text": "Eyes closed, from the top of your head, past your right shoulder, hand, leg... Now the left side...",
+      "bbox": {
+        "x": 0.1328,
+        "y": 0.1306,
+        "w": 0.2091,
+        "h": 0.1194
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p32_03",
+      "panelIndex": 1,
+      "panelName": "Panel 3 - Wing",
+      "layerName": "P2 - Then the flow stops",
+      "speaker": "wing",
+      "text": "Then the flow gradually stops...",
+      "bbox": {
+        "x": 0.7885,
+        "y": 0.2965,
+        "w": 0.143,
+        "h": 0.0745
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p32_04",
+      "panelIndex": 1,
+      "panelName": "Panel 3 - Wing",
+      "layerName": "P2 - The shape of an aura",
+      "speaker": "wing",
+      "text": "The shape of an aura surrounding you ripples in your mind.",
+      "bbox": {
+        "x": 0.488,
+        "y": 0.3021,
+        "w": 0.1634,
+        "h": 0.0681
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p32_05",
+      "panelIndex": 3,
+      "panelName": "Panel 5 - Wing",
+      "layerName": "P5 - They're",
+      "speaker": "wing",
+      "text": "They're...",
+      "bbox": {
+        "x": 0.7452,
+        "y": 0.8874,
+        "w": 0.1382,
+        "h": 0.028
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[stunned] They're..."
+    },
+    {
+      "id": "p32_06",
+      "panelIndex": 3,
+      "panelName": "Panel 5 - Wing",
+      "layerName": "P5 - Incredible",
+      "speaker": "wing",
+      "text": "Incredible.",
+      "bbox": {
+        "x": 0.1593,
+        "y": 0.8874,
+        "w": 0.1742,
+        "h": 0.028
+      },
+      "pauseAfterMs": 380,
+      "skip": false,
+      "dub_text": "[awed] Incredible."
+    }
+  ],
+  "page_33": [
+    {
+      "id": "p33_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - They understood",
+      "speaker": "wing",
+      "text": "They understood without me saying it: their bodies are naturally an ideal place for Ten.",
+      "bbox": {
+        "x": 0.5199,
+        "y": 0.0577,
+        "w": 0.2367,
+        "h": 0.0845
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p33_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - Just a little advice",
+      "speaker": "wing",
+      "text": "Just a little advice was enough for them to master this technique.",
+      "bbox": {
+        "x": 0.5144,
+        "y": 0.256,
+        "w": 0.1736,
+        "h": 0.1069
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p33_03",
+      "panelIndex": 1,
+      "panelName": "Panel 3 - Gon, Killua and Wing",
+      "layerName": "P2 - Magnificent",
+      "speaker": "wing",
+      "text": "It's magnificent...",
+      "bbox": {
+        "x": 0.3281,
+        "y": 0.1422,
+        "w": 0.1556,
+        "h": 0.0384
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "[awed] It's magnificent..."
+    },
+    {
+      "id": "p33_04",
+      "panelIndex": 1,
+      "panelName": "Panel 3 - Gon, Killua and Wing",
+      "layerName": "P2 - But worrying",
+      "speaker": "wing",
+      "text": "But worrying...",
+      "bbox": {
+        "x": 0.3197,
+        "y": 0.2825,
+        "w": 0.146,
+        "h": 0.0412
+      },
+      "pauseAfterMs": 320,
+      "skip": false,
+      "dub_text": "[uneasy] But worrying..."
+    },
+    {
+      "id": "p33_05",
+      "panelIndex": 1,
+      "panelName": "Panel 3 - Gon, Killua and Wing",
+      "layerName": "P3 - Open your eyes",
+      "speaker": "wing",
+      "text": "Open your eyes slowly.",
+      "bbox": {
+        "x": 0.1641,
+        "y": 0.3069,
+        "w": 0.1105,
+        "h": 0.0477
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p33_06",
+      "panelIndex": 2,
+      "panelName": "Panel 4 - Wing",
+      "layerName": "P4 - How do you feel",
+      "speaker": "wing",
+      "text": "How do you feel?",
+      "bbox": {
+        "x": 0.7789,
+        "y": 0.4335,
+        "w": 0.1256,
+        "h": 0.0396
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p33_07",
+      "panelIndex": 2,
+      "panelName": "Panel 4 - Wing",
+      "layerName": "P4 - Well",
+      "speaker": "gon",
+      "text": "Well...",
+      "bbox": {
+        "x": 0.5998,
+        "y": 0.4363,
+        "w": 0.0937,
+        "h": 0.0264
+      },
+      "pauseAfterMs": 200,
+      "skip": false,
+      "dub_text": "[thoughtful] Well..."
+    },
+    {
+      "id": "p33_08",
+      "panelIndex": 2,
+      "panelName": "Panel 4 - Wing",
+      "layerName": "P4 - Inside a liquid",
+      "speaker": "gon",
+      "text": "It feels like I'm inside a liquid...",
+      "bbox": {
+        "x": 0.4724,
+        "y": 0.4171,
+        "w": 0.1177,
+        "h": 0.0749
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[amazed] It feels like I'm inside a liquid..."
+    },
+    {
+      "id": "p33_09",
+      "panelIndex": 3,
+      "panelName": "Panel 5 - Killua",
+      "layerName": "P5 - Light clothes",
+      "speaker": "killua",
+      "text": "It's like wearing very light clothes...",
+      "bbox": {
+        "x": 0.3281,
+        "y": 0.4279,
+        "w": 0.1298,
+        "h": 0.0657
+      },
+      "pauseAfterMs": 300,
+      "skip": false,
+      "dub_text": "[impressed] It's like wearing very light clothes..."
+    },
+    {
+      "id": "p33_10",
+      "panelIndex": 4,
+      "panelName": "Panel 6 - Wing",
+      "layerName": "P6 - Try to picture this",
+      "speaker": "wing",
+      "text": "Try to picture this in your minds every day.",
+      "bbox": {
+        "x": 0.6725,
+        "y": 0.5805,
+        "w": 0.1839,
+        "h": 0.0713
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p33_11",
+      "panelIndex": 4,
+      "panelName": "Panel 6 - Wing",
+      "layerName": "P6 - Once you get used to it",
+      "speaker": "wing",
+      "text": "Once you get used to it, you'll be able to use Ten even while you sleep.",
+      "bbox": {
+        "x": 0.1046,
+        "y": 0.5737,
+        "w": 0.2073,
+        "h": 0.0845
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p33_sfx_01",
+      "panelIndex": 5,
+      "panelName": "Panel 7 - Gon, Killua and Wing",
+      "layerName": "P7 - SFX ZOON",
+      "speaker": "sfx",
+      "text": "ZOON",
+      "bbox": {
+        "x": 0.5998,
+        "y": 0.6991,
+        "w": 0.1604,
+        "h": 0.0521
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    }
+  ],
+  "page_34": [
+    {
+      "id": "p34_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - More hostile",
+      "speaker": "wing",
+      "text": "Now I'm going to be more hostile.",
+      "bbox": {
+        "x": 0.7596,
+        "y": 0.1322,
+        "w": 0.1592,
+        "h": 0.0725
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "[serious] Now I'm going to be more hostile."
+    },
+    {
+      "id": "p34_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Wing",
+      "layerName": "P1 - My Nen on you",
+      "speaker": "wing",
+      "text": "And I'll use my Nen on you.",
+      "bbox": {
+        "x": 0.1659,
+        "y": 0.1246,
+        "w": 0.1676,
+        "h": 0.0605
+      },
+      "pauseAfterMs": 300,
+      "skip": false,
+      "dub_text": "[firm] And I'll use my Nen on you."
+    },
+    {
+      "id": "p34_sfx_01",
+      "panelIndex": 1,
+      "panelName": "Panel 2 - Gon and Killua",
+      "layerName": "P2 - SFX GOGOGO",
+      "speaker": "sfx",
+      "text": "GOGOGO",
+      "bbox": {
+        "x": 0.6214,
+        "y": 0.262,
+        "w": 0.1911,
+        "h": 0.0489
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p34_03",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Wing",
+      "layerName": "P3 - Until just now",
+      "speaker": "wing",
+      "text": "Until just now...",
+      "bbox": {
+        "x": 0.5427,
+        "y": 0.3033,
+        "w": 0.1256,
+        "h": 0.0388
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p34_sfx_02",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Wing",
+      "layerName": "P3 - SFX GOGOGO",
+      "speaker": "sfx",
+      "text": "GOGOGO",
+      "bbox": {
+        "x": 0.5541,
+        "y": 0.3482,
+        "w": 0.1153,
+        "h": 0.034
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p34_04",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Wing",
+      "layerName": "P3 - Just being here",
+      "speaker": "wing",
+      "text": "Just being here was painful for you.",
+      "bbox": {
+        "x": 0.3961,
+        "y": 0.3081,
+        "w": 0.1165,
+        "h": 0.0597
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p34_05",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Killua",
+      "layerName": "P4 - Yes",
+      "speaker": "killua",
+      "text": "Yes...",
+      "bbox": {
+        "x": 0.2999,
+        "y": 0.3025,
+        "w": 0.0805,
+        "h": 0.0276
+      },
+      "pauseAfterMs": 200,
+      "skip": false,
+      "dub_text": "[confident] Yes..."
+    },
+    {
+      "id": "p34_06",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Killua",
+      "layerName": "P4 - Ice example",
+      "speaker": "killua",
+      "text": "I think I get your ice example now.",
+      "bbox": {
+        "x": 0.2188,
+        "y": 0.4007,
+        "w": 0.1586,
+        "h": 0.0713
+      },
+      "pauseAfterMs": 300,
+      "skip": false,
+      "dub_text": "[smirking] I think I get your ice example now."
+    },
+    {
+      "id": "p34_07",
+      "panelIndex": 6,
+      "panelName": "Panel 7 - Wing",
+      "layerName": "P7 - If you can avoid it",
+      "speaker": "wing",
+      "text": "If you can avoid it...",
+      "bbox": {
+        "x": 0.7915,
+        "y": 0.716,
+        "w": 0.1322,
+        "h": 0.0585
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p34_08",
+      "panelIndex": 6,
+      "panelName": "Panel 7 - Wing",
+      "layerName": "P7 - Break his wall",
+      "speaker": "wing",
+      "text": "You'll be able to break down his wall.",
+      "bbox": {
+        "x": 0.6364,
+        "y": 0.7132,
+        "w": 0.1478,
+        "h": 0.0697
+      },
+      "pauseAfterMs": 260,
+      "skip": false
+    },
+    {
+      "id": "p34_09",
+      "panelIndex": 7,
+      "panelName": "Panel 8 - Wing",
+      "layerName": "P8 - Let's go",
+      "speaker": "wing",
+      "text": "Let's go.",
+      "bbox": {
+        "x": 0.4063,
+        "y": 0.714,
+        "w": 0.0901,
+        "h": 0.0497
+      },
+      "pauseAfterMs": 400,
+      "skip": false,
+      "dub_text": "[determined] Let's go."
+    }
+  ],
+  "page_35": [
+    {
+      "id": "p35_sfx_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Hisoka",
+      "layerName": "P1 - !",
+      "speaker": "sfx",
+      "text": "!",
+      "bbox": {
+        "x": 0.8324,
+        "y": 0.1406,
+        "w": 0.0601,
+        "h": 0.0521
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p35_sfx_02",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Gon and Killua",
+      "layerName": "P4 - SFX ZON",
+      "speaker": "sfx",
+      "text": "ZON",
+      "bbox": {
+        "x": 0.1364,
+        "y": 0.5008,
+        "w": 0.0829,
+        "h": 0.0436
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p35_sfx_03",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Gon and Killua",
+      "layerName": "P4 - SFX ZON",
+      "speaker": "sfx",
+      "text": "ZON",
+      "bbox": {
+        "x": 0.8714,
+        "y": 0.4992,
+        "w": 0.0865,
+        "h": 0.0444
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    }
+  ],
+  "page_36": [
+    {
+      "id": "p36_sfx_01",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Hisoka",
+      "layerName": "P4 - SFX DAM",
+      "speaker": "sfx",
+      "text": "DAM!!",
+      "bbox": {
+        "x": 0.8119,
+        "y": 0.857,
+        "w": 0.1226,
+        "h": 0.0448
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p36_01",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Hisoka",
+      "layerName": "P5 - Welcome",
+      "speaker": "hisoka",
+      "text": "Welcome to the 200th floor.",
+      "bbox": {
+        "x": 0.4976,
+        "y": 0.6983,
+        "w": 0.1135,
+        "h": 0.0669
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[amused] Welcome to the 200th floor."
+    },
+    {
+      "id": "p36_02",
+      "panelIndex": 4,
+      "panelName": "Panel 5 - Hisoka",
+      "layerName": "P5 - Without an initiation",
+      "speaker": "hisoka",
+      "text": "Looks like you'll pass without an initiation.",
+      "bbox": {
+        "x": 0.3594,
+        "y": 0.6999,
+        "w": 0.1358,
+        "h": 0.0657
+      },
+      "pauseAfterMs": 380,
+      "skip": false,
+      "dub_text": "[playful] Looks like you'll pass without an initiation."
+    }
+  ],
+  "page_37": [
+    {
+      "id": "p37_01",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Hisoka",
+      "layerName": "P1 - If you win even one",
+      "speaker": "hisoka",
+      "text": "If you win even one fight in this group...",
+      "bbox": {
+        "x": 0.6917,
+        "y": 0.1515,
+        "w": 0.1706,
+        "h": 0.0713
+      },
+      "pauseAfterMs": 260,
+      "skip": false,
+      "dub_text": "[sly] If you win even one fight in this group..."
+    },
+    {
+      "id": "p37_02",
+      "panelIndex": 0,
+      "panelName": "Panel 1 - Hisoka",
+      "layerName": "P1 - I will be your opponent",
+      "speaker": "hisoka",
+      "text": "I'll be your opponent!!",
+      "bbox": {
+        "x": 0.1286,
+        "y": 0.139,
+        "w": 0.1718,
+        "h": 0.0685
+      },
+      "pauseAfterMs": 400,
+      "skip": false,
+      "dub_text": "[excited, sinister] I'll be your opponent!!"
+    },
+    {
+      "id": "p37_sfx_01",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Three fighters",
+      "layerName": "P3 - SFX ZOON",
+      "speaker": "sfx",
+      "text": "ZOON",
+      "bbox": {
+        "x": 0.1202,
+        "y": 0.3213,
+        "w": 0.0631,
+        "h": 0.0264
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p37_sfx_02",
+      "panelIndex": 2,
+      "panelName": "Panel 3 - Three fighters",
+      "layerName": "P3 - SFX ZOON",
+      "speaker": "sfx",
+      "text": "ZOON",
+      "bbox": {
+        "x": 0.3979,
+        "y": 0.3201,
+        "w": 0.0697,
+        "h": 0.0276
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p37_sfx_03",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Gido, Sadaso and Riehlvelt",
+      "layerName": "P4 - SFX GOGOGO",
+      "speaker": "sfx",
+      "text": "GOGOGOGOGO",
+      "bbox": {
+        "x": 0.5373,
+        "y": 0.4211,
+        "w": 0.265,
+        "h": 0.0432
+      },
+      "pauseAfterMs": 320,
+      "skip": true
+    },
+    {
+      "id": "p37_03",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Gido, Sadaso and Riehlvelt",
+      "layerName": "P4 - Newbies",
+      "speaker": "riehlvelt",
+      "text": "Newbies?",
+      "bbox": {
+        "x": 0.7699,
+        "y": 0.6066,
+        "w": 0.0715,
+        "h": 0.0372
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "[smug] Newbies?"
+    },
+    {
+      "id": "p37_04",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Gido, Sadaso and Riehlvelt",
+      "layerName": "P4 - Seems so",
+      "speaker": "sadaso",
+      "text": "Seems so.",
+      "bbox": {
+        "x": 0.1767,
+        "y": 0.504,
+        "w": 0.0721,
+        "h": 0.0344
+      },
+      "pauseAfterMs": 240,
+      "skip": false,
+      "dub_text": "[calm] Seems so."
+    },
+    {
+      "id": "p37_05",
+      "panelIndex": 3,
+      "panelName": "Panel 4 - Gido, Sadaso and Riehlvelt",
+      "layerName": "P4 - Heh heh heh",
+      "speaker": "gido",
+      "text": "Heh heh heh",
+      "bbox": {
+        "x": 0.2332,
+        "y": 0.6823,
+        "w": 0.0516,
+        "h": 0.0513
+      },
+      "pauseAfterMs": 400,
+      "skip": false,
+      "dub_text": "[cackles] Heh heh heh."
+    }
+  ]
+}
