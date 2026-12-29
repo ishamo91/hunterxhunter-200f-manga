@@ -23,6 +23,8 @@ CORE_FILES = [
     Path("index.html"),
     Path("styles.css"),
     Path("app.js"),
+    Path("HunterxHunter_200F_Synopsis_and_Characters.pdf"),
+    Path("assets/audio/bgm_200f.mp3"),
     Path("cover_fonts/BarlowSemiCondensed-Medium.ttf"),
     Path("cover_fonts/BarlowSemiCondensed-Bold.ttf"),
     Path("cover_fonts/LICENSE"),

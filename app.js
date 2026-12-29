@@ -58,7 +58,7 @@
   let bgmEnabled = true;
   const BGM_VOLUME = 0.24;
   const BGM_DUCKED_VOLUME = 0.08;
-  const bgmEl = new Audio('assets/audio/bgm_200f.mp3');
+  const bgmEl = new Audio('assets/audio/bgm_200f.mp3?v=2');
   bgmEl.loop = true;
   bgmEl.volume = BGM_VOLUME;
 
