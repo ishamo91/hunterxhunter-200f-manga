@@ -60,28 +60,29 @@
   }
 
   function syncLayoutMetrics() {
+    document.documentElement.style.setProperty('--app-h', `${window.innerHeight}px`);
     if (uiHidden) return;
     const mastheadEl = document.querySelector('.masthead');
     const mastheadH = mastheadEl ? Math.ceil(mastheadEl.getBoundingClientRect().height) : 56;
-    const topSpace = mastheadH + 14;
-    let bottomSpace = 18;
+    const topSpace = mastheadH + 10;
+    let bottomSpace = 14;
 
     const voiceVisible = voiceBar && voiceBar.classList.contains('visible');
     const pagerVisible = pagerBar && pagerBar.classList.contains('visible');
 
     if (pagerVisible && voiceVisible) {
       const pagerH = Math.ceil(pagerBar.getBoundingClientRect().height);
-      const voiceBottom = pagerH + 22;
+      const voiceBottom = pagerH + 20;
       voiceBar.style.bottom = `${voiceBottom}px`;
       const voiceH = Math.ceil(voiceBar.getBoundingClientRect().height);
-      bottomSpace = voiceBottom + voiceH + 14;
+      bottomSpace = voiceBottom + voiceH + 10;
     } else if (voiceVisible) {
       voiceBar.style.bottom = '';
       const voiceH = Math.ceil(voiceBar.getBoundingClientRect().height);
-      bottomSpace = voiceH + 26;
+      bottomSpace = voiceH + 22;
     } else if (pagerVisible) {
       const pagerH = Math.ceil(pagerBar.getBoundingClientRect().height);
-      bottomSpace = pagerH + 26;
+      bottomSpace = pagerH + 22;
     }
 
     document.documentElement.style.setProperty('--paged-top', `${topSpace}px`);
