@@ -21,6 +21,7 @@
   const drawerBackdrop = document.getElementById('drawerBackdrop');
 
   const bgmToggleBtn = document.getElementById('bgmToggleBtn');
+  const uiRestoreBtn = document.getElementById('uiRestoreBtn');
   const voiceToggleBtn = document.getElementById('voiceToggleBtn');
   const voiceBar = document.getElementById('voiceBar');
   const voicePlayBtn = document.getElementById('voicePlayBtn');
@@ -50,6 +51,51 @@
   let activeLineIdx = -1;
   let pauseTimer = null;
   let autoScrollLockUntil = 0;
+  let uiHidden = false;
+
+  function setUiHidden(hidden) {
+    uiHidden = hidden;
+    document.body.classList.toggle('ui-hidden', hidden);
+    syncLayoutMetrics();
+  }
+
+  function syncLayoutMetrics() {
+    if (uiHidden) return;
+    const mastheadEl = document.querySelector('.masthead');
+    const mastheadH = mastheadEl ? Math.ceil(mastheadEl.getBoundingClientRect().height) : 56;
+    const topSpace = mastheadH + 14;
+    let bottomSpace = 18;
+
+    const voiceVisible = voiceBar && voiceBar.classList.contains('visible');
+    const pagerVisible = pagerBar && pagerBar.classList.contains('visible');
+
+    if (pagerVisible && voiceVisible) {
+      const pagerH = Math.ceil(pagerBar.getBoundingClientRect().height);
+      const voiceBottom = pagerH + 22;
+      voiceBar.style.bottom = `${voiceBottom}px`;
+      const voiceH = Math.ceil(voiceBar.getBoundingClientRect().height);
+      bottomSpace = voiceBottom + voiceH + 14;
+    } else if (voiceVisible) {
+      voiceBar.style.bottom = '';
+      const voiceH = Math.ceil(voiceBar.getBoundingClientRect().height);
+      bottomSpace = voiceH + 26;
+    } else if (pagerVisible) {
+      const pagerH = Math.ceil(pagerBar.getBoundingClientRect().height);
+      bottomSpace = pagerH + 26;
+    }
+
+    document.documentElement.style.setProperty('--paged-top', `${topSpace}px`);
+    document.documentElement.style.setProperty('--paged-bottom', `${bottomSpace}px`);
+    if (currentLayout !== 'paged') {
+      readerEl.style.paddingTop = `${topSpace + 10}px`;
+      readerEl.style.paddingBottom = `${bottomSpace + 12}px`;
+    } else {
+      readerEl.style.paddingTop = '';
+      readerEl.style.paddingBottom = '';
+    }
+  }
+
+  window.addEventListener('resize', syncLayoutMetrics);
   const audioEl = new Audio();
   const preloadEl = new Audio();
   audioEl.volume = voiceVolumeSlider ? Number(voiceVolumeSlider.value) : 0.9;
@@ -354,6 +400,7 @@
     if (voiceBar) {
       voiceBar.classList.toggle('visible', enabled);
     }
+    syncLayoutMetrics();
     if (!enabled) {
       stopVoice(true);
     } else {
@@ -818,6 +865,7 @@
     pagerBar.classList.toggle('visible', layout === 'paged');
     document.body.classList.toggle('is-paged', layout === 'paged');
     applyLayoutVisibility();
+    syncLayoutMetrics();
   }
 
   function applyLayoutVisibility() {
@@ -898,6 +946,27 @@
   indexCloseBtn.addEventListener('click', closeDrawer);
   drawerBackdrop.addEventListener('click', closeDrawer);
 
+  if (uiRestoreBtn) {
+    uiRestoreBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      setUiHidden(false);
+    });
+  }
+
+  // Tap/click on page toggles YouTube-style immersive UI (except in panel/paint drag or bubble clicks)
+  let readerDownX = 0;
+  let readerDownY = 0;
+  readerEl.addEventListener('pointerdown', (e) => {
+    readerDownX = e.clientX;
+    readerDownY = e.clientY;
+  });
+  readerEl.addEventListener('click', (e) => {
+    if (Math.hypot(e.clientX - readerDownX, e.clientY - readerDownY) > 8) return;
+    if (e.target.closest('.bubble-hitbox, .panel-hitbox, button, input, a')) return;
+    if (currentMode === 'panel' || currentMode === 'paint') return;
+    setUiHidden(!uiHidden);
+  });
+
   if (bgmToggleBtn) {
     bgmToggleBtn.addEventListener('click', () => setBgmEnabled(!bgmEnabled));
   }
@@ -941,7 +1010,13 @@
   document.addEventListener('keydown', (e) => {
     if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
     if (e.key === 'Escape') {
-      closeDrawer();
+      if (indexDrawer.classList.contains('open')) {
+        closeDrawer();
+      } else if (uiHidden) {
+        setUiHidden(false);
+      }
+    } else if (e.key === 'h' || e.key === 'H') {
+      setUiHidden(!uiHidden);
     } else if (e.key === ' ' && voiceEnabled) {
       e.preventDefault();
       toggleVoicePlay();
@@ -964,4 +1039,5 @@
 
   setRadius(radius);
   updateIndicators();
+  requestAnimationFrame(syncLayoutMetrics);
 })();
